@@ -28,7 +28,7 @@
     }
   ],
   "audience_fit": "Personas con pasaporte de fuera de la UE/EEE (incluye Latinoamérica), carrera hecha fuera de Países Bajos, inglés demostrado y admisión a un máster en inglés de Radboud.",
-  "alt_text": "Ficha editorial de DiegoVal Academy, serie Oportunidad. Beca para un máster en Países Bajos: la universidad Radboud baja la matrícula a 2 771 euros (por confirmar). Plazo: 31 de enero de 2027, hasta las 23:59 (hora de Países Bajos). Piden pasaporte de fuera de la Unión Europea. Lo que pocos explican: el 31 de enero solo envías; el 14 de febrero el expediente debe estar completo. Fuente: ru.nl, verificado el 2026-11-30.",
+  "alt_text": "Ficha editorial de DiegoVal Academy, serie Oportunidad. Beca para un máster en Países Bajos: en la universidad Radboud pagas 2 771 euros de matrícula (por confirmar). Máximo 32 plazas. Plazo: 31 de enero de 2027, hasta las 23:59 (hora de Países Bajos). Piden pasaporte de fuera de la Unión Europea. Lo que pocos explican: el 31 de enero envías la solicitud y hasta el 14 de febrero completas lo que falte. Fuente: ru.nl, verificado el 2026-11-30.",
   "models_used": {
     "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
   },

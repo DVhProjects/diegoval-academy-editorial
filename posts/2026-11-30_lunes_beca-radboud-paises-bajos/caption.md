@@ -1,21 +1,19 @@
-¿Quieres un máster en Países Bajos pero la matrícula te preocupa? 🌷
-
-La universidad Radboud (Nijmegen) tiene una beca que baja lo que pagas por estudiar.
+¿Quieres un máster en Países Bajos pero la matrícula te preocupa? 🌷 La universidad Radboud tiene una beca que la baja.
 
 En corto:
-• Qué es: la Beca Radboud (Radboud Scholarship Programme), para un máster en inglés que empieza el 1 de septiembre de 2027.
-• Cuánto: la matrícula (lo que cuesta estudiar) baja a 2 771 euros, cantidad por confirmar. Sin beca puede ser unos 19 000 euros, según el máster. Cubre también visado, permiso de residencia y seguros. No cubre vivir ni estudiar.
-• Quién: pasaporte de fuera de la Unión Europea y del Espacio Económico Europeo, carrera hecha fuera de Países Bajos, inglés demostrado y admisión completa al máster.
+• Qué es: la Beca Radboud, para un máster en inglés que empieza el 1 de septiembre de 2027 (no vale Erasmus Mundus).
+• Cuánto: pagas 2 771 euros de matrícula (lo que cuesta estudiar), cantidad por confirmar. La beca también paga visado, permiso de residencia y seguros. No paga casa, comida ni material de estudio.
+• Quién: pasaporte de fuera de la Unión Europea, Noruega, Islandia y Liechtenstein, y ningún estudio previo en Países Bajos.
+• Plazas: máximo 32.
 • Plazo: 31 de enero de 2027, a las 23:59 (hora de Países Bajos).
 
-Por qué es conocida: Radboud figura entre las universidades de la beca NL Scholarship, que financia el Gobierno neerlandés.
+Por qué es conocida: el portal oficial para estudiar en Países Bajos incluye a Radboud en otra beca neerlandesa con apoyo del Gobierno.
 
-Lo que pocos explican: el 31 de enero solo envías. El expediente debe estar completo el 14 de febrero, o no cuenta.
+Lo que pocos explican: el 31 de enero envías la solicitud. Hasta el 14 de febrero completas lo que falte, o no la aceptan.
 
 Cómo empezar:
-1. Solicita admisión al máster en el sistema de Radboud (OSIRIS) y marca que quieres la beca.
-2. Sube dos cartas de recomendación y tu currículum. Pídelas ya.
-3. Completa el expediente antes del 14 de febrero.
+1. En OSIRIS (el formulario web de Radboud), pide admisión y marca la beca.
+2. Sube dos cartas de recomendación (textos donde un profesor explica por qué eres buen estudiante) y tu currículum.
 
 Oficial (en inglés): https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme
 
