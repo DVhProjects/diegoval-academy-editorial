@@ -1,0 +1,23 @@
+{
+ "series": "miercoles",
+ "kicker": "Oportunidad · Máster en Países Bajos",
+ "issue": "N.º 024 · 30 de noviembre de 2026",
+ "headline": "Beca para un máster en Países Bajos",
+ "dek": "La universidad Radboud baja tu matrícula a 2 771 euros. Para quien viene de fuera de Europa.",
+ "highlight": {
+  "label": "Plazo para solicitar",
+  "value": "31 ene 2027",
+  "note": "Hasta las 23:59 (hora de Países Bajos)"
+ },
+ "facts": [
+  {"label": "Cubre", "value": "Matrícula de 2 771 € (por confirmar)"},
+  {"label": "Pide", "value": "Pasaporte de fuera de la Unión Europea"},
+  {"label": "No cubre", "value": "Gastos de vida y de estudio"}
+ ],
+ "tip": {
+  "label": "Lo que pocos explican",
+  "text": "El 31 de enero solo envías. El 14 de febrero el expediente debe estar completo, o no cuenta."
+ },
+ "source": "ru.nl",
+ "verified": "2026-11-30"
+}
