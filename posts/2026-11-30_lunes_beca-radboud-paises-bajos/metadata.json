@@ -34,7 +34,7 @@
   },
   "style_version": 3,
   "format": "image",
-  "status": "draft",
+  "status": "scheduled",
   "series": "miercoles",
   "instagram": {
     "format": "carrusel",
@@ -44,12 +44,14 @@
       "answer": "sí",
       "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-11-30, 3.ª revisión (1.ª y 2.ª fueron «no»; se corrigieron ambigüedad de importe, plazas, exclusiones y siglas)",
       "checked_text_sha256": "eac890f23bad2980dc2a398e51c1bab81a603aad384986ff9d7765b46d57b2c1"
-    }
+    },
+    "buffer_post_id": "6b0d13d5fdca5b48943bb1bc"
   },
   "plain_language_check": {
     "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
     "answer": "sí",
     "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-11-30, 3.ª revisión (1.ª y 2.ª fueron «no»; se corrigieron ambigüedad de importe, plazas, exclusiones y siglas)",
     "checked_text_sha256": "f33a41fda2a3f069bcee12fbfed2c6abbf3e4bc6e2bda3e93b64028ad1c11b67"
-  }
+  },
+  "buffer_post_id": "6b0d13cb3e3c7401222132b7"
 }
