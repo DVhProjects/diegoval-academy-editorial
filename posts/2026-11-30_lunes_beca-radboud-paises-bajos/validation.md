@@ -1,7 +1,7 @@
 # Validación — 2026-11-30_lunes_beca-radboud-paises-bajos
 
-Ejecutado: 2026-11-30T07:11:47+01:00
-Decisión: **BLOQUEADA: no publicar**
+Ejecutado: 2026-11-30T07:12:08+01:00
+Decisión: **APROBADA para publicar**
 
 | Estado | Comprobación | Detalle |
 |---|---|---|
@@ -22,7 +22,7 @@ Decisión: **BLOQUEADA: no publicar**
 | PASS | Lenguaje sencillo: siglas (imagen) | todas explicadas o ninguna |
 | PASS | Lenguaje sencillo: palabras difíciles (imagen) | sin burocracia ni calcos detectados |
 | PASS | Lenguaje sencillo: frases largas | todas ≤ 32 palabras |
-| FAIL | Lenguaje sencillo: revisión del verificador | falta metadata.plain_language_check con la pregunta exacta, answer 'sí', reviewer y checked_text_sha256 (python3 scripts/validate_post.py <carpeta> --plain-hash) |
+| PASS | Lenguaje sencillo: revisión del verificador | respuesta 'sí' de verificador-convocatorias (subagente Sonnet), 2026-11-30, 3.ª revisión (1.ª y 2.ª fueron «no»; se corrigieron ambigüedad de importe, plazas, exclusiones y siglas) |
 | PASS | Evidencia de popularidad | 2 señales documentadas |
 | PASS | Plazo | 2027-01-31T23:59:00+01:00 (quedan 62 días) |
 | PASS | Duplicados | sin repeticiones en 42 filas de todas las plataformas (URL canónica, topic_key y vídeo; mismo día en otra red permitido) |
