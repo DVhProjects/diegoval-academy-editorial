@@ -38,6 +38,18 @@
   "series": "miercoles",
   "instagram": {
     "format": "carrusel",
-    "format_reason": "Carrusel de 5 imágenes: explica los pasos de la solicitud; no hay vídeo oficial en español verificado."
+    "format_reason": "Carrusel de 5 imágenes: explica los pasos de la solicitud; no hay vídeo oficial en español verificado.",
+    "plain_language_check": {
+      "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+      "answer": "sí",
+      "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-02; respondió sí y propuso 3 aclaraciones, aplicadas antes de calcular el hash",
+      "checked_text_sha256": "1c492b9a4e36e4ec19585abf9a5d8e1c3cd4deac84736fd0007a0bb818510bf1"
+    }
+  },
+  "plain_language_check": {
+    "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+    "answer": "sí",
+    "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-02; respondió sí y propuso 3 aclaraciones, aplicadas antes de calcular el hash",
+    "checked_text_sha256": "25271b83bd92d7e310e2d086384ac9f5713b54059a41a60224ecbae43545a4f3"
   }
 }
