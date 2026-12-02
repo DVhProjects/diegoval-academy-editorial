@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-02",
+  "weekday": "miercoles",
+  "type": "oportunidad",
+  "category": "beca_master",
+  "topic": "Máster Erasmus Mundus NOHA en acción humanitaria 2027-2029, con beca de 1 400 euros al mes",
+  "topic_key": "noha-ayuda-humanitaria-2027-2029",
+  "primary_url": "https://nohanet.org/en/masters",
+  "deadline": "2026-12-15T23:59:00+00:00",
+  "verified_date": "2026-12-02",
+  "buffer_channel_id": "6ae0bdf22f1f5ed648eb92f9",
+  "instagram_channel_id": "6ae71fe8e29c69a17126342a",
+  "platforms": [
+    "linkedin",
+    "instagram"
+  ],
+  "call_status": "abierta",
+  "popularity_evidence": [
+    {
+      "criterio": "respaldo UE",
+      "evidencia": "Máster conjunto Erasmus Mundus, financiado por la Unión Europea, con ocho universidades de ocho países",
+      "url": "https://nohanet.org/en/masters"
+    },
+    {
+      "criterio": "ediciones previas documentadas",
+      "evidencia": "Red NOHA creada en 1993 con apoyo de la Comisión Europea; ediciones anteriores (2025-2027) documentadas",
+      "url": "https://ifhv.de/teaching/noha/how-to-apply"
+    }
+  ],
+  "audience_fit": "Personas hispanohablantes con carrera terminada interesadas en ayuda humanitaria; el primer semestre en Deusto (España) es en español.",
+  "alt_text": "Ficha editorial de DiegoVal Academy, serie Oportunidad. Máster europeo de ayuda humanitaria de dos años, con beca de 1 400 euros al mes durante 24 meses. Plazo: 15 de diciembre de 2026, hasta las 23:59 (hora de Londres). Piden carrera terminada y examen de inglés. Lo que pocos explican: piden un comprobante de residencia de los últimos 12 meses; no vale pasaporte, documento de identidad ni factura. Fuente: nohanet.org, verificado el 2026-12-02.",
+  "models_used": {
+    "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
+  },
+  "style_version": 3,
+  "format": "image",
+  "status": "draft",
+  "series": "miercoles",
+  "instagram": {
+    "format": "carrusel",
+    "format_reason": "Carrusel de 5 imágenes: explica los pasos de la solicitud; no hay vídeo oficial en español verificado."
+  }
+}

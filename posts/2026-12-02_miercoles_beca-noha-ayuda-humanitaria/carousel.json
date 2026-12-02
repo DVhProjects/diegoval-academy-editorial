@@ -1,0 +1,79 @@
+{
+ "series": "miercoles",
+ "kicker": "Oportunidad · Máster en Europa",
+ "cover": {
+  "title": "Máster europeo de ayuda humanitaria, con beca",
+  "highlight": "beca",
+  "subtitle": "Dos años en Europa. Plazo: 15 de diciembre de 2026."
+ },
+ "slides": [
+  {
+   "type": "points",
+   "title": "¿Qué es este máster?",
+   "items": [
+    {
+     "icon": "info",
+     "text": "Es un máster Erasmus Mundus (programa de la Unión Europea) de ayuda humanitaria: ayudar en guerras o desastres."
+    },
+    {
+     "icon": "globe",
+     "text": "Dura 2 años. Se estudia en Francia, Malta, Países Bajos, Alemania, España, Irlanda, Polonia y Suecia."
+    },
+    {
+     "icon": "euro",
+     "text": "La beca da 1 400 euros al mes, durante 24 meses. Cubre viaje, visado, instalación y gastos del día a día."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "¿Cómo se pide?",
+   "items": [
+    {
+     "text": "Rellena el formulario por internet en la web del máster. No envíes papeles por correo."
+    },
+    {
+     "text": "Sube pasaporte, título, notas, currículum en inglés y dos cartas de recomendación (textos de profesores sobre ti)."
+    },
+    {
+     "text": "Sube un examen de inglés (IELTS, nota 6,5). Si empiezas en España (Deusto), el primer semestre pide español."
+    },
+    {
+     "text": "Plazo: 15 de diciembre de 2026, a las 23:59 (hora de Londres)."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Un consejo importante",
+   "items": [
+    {
+     "icon": "calendar",
+     "text": "Piden un comprobante de dónde vives (últimos 12 meses). No vale el pasaporte, el documento de identidad ni una factura."
+    },
+    {
+     "icon": "info",
+     "text": "Solo pueden pedirla quienes ya terminaron la carrera antes del plazo, y no quien ya tuvo otra beca Erasmus Mundus."
+    }
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "En resumen",
+   "items": [
+    {
+     "text": "Máster europeo de ayuda humanitaria, de 2 años, con beca de 1 400 euros al mes."
+    },
+    {
+     "text": "Plazo: 15 de diciembre de 2026, a las 23:59 (hora de Londres)."
+    },
+    {
+     "text": "Esta semana: pide el comprobante de residencia y tus dos cartas de recomendación."
+    }
+   ],
+   "cta": "Más información: nohanet.org"
+  }
+ ],
+ "source": "nohanet.org",
+ "verified": "2026-12-02"
+}
