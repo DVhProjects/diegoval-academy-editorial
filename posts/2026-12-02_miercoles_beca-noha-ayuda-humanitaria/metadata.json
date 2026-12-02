@@ -42,14 +42,14 @@
     "plain_language_check": {
       "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
       "answer": "sí",
-      "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-02; respondió sí y propuso 3 aclaraciones, aplicadas antes de calcular el hash",
-      "checked_text_sha256": "1c492b9a4e36e4ec19585abf9a5d8e1c3cd4deac84736fd0007a0bb818510bf1"
+      "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-02, 3.ª revisión sobre el texto definitivo: sí",
+      "checked_text_sha256": "1dc0f8ac9b84e0c19290d456482f75c9494090496cf71a204ef30a55b69308ac"
     }
   },
   "plain_language_check": {
     "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
     "answer": "sí",
-    "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-02; respondió sí y propuso 3 aclaraciones, aplicadas antes de calcular el hash",
-    "checked_text_sha256": "25271b83bd92d7e310e2d086384ac9f5713b54059a41a60224ecbae43545a4f3"
+    "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-02, 3.ª revisión sobre el texto definitivo: sí",
+    "checked_text_sha256": "6e9ba9dff9e95d5385cfba3e66bcc2cfac5663036f1315a419bd272c041d1294"
   }
 }

@@ -1,7 +1,7 @@
 # Validación — 2026-12-02_miercoles_beca-noha-ayuda-humanitaria
 
-Ejecutado: 2026-12-02T07:12:18+01:00
-Decisión: **BLOQUEADA: no publicar**
+Ejecutado: 2026-12-02T07:13:15+01:00
+Decisión: **APROBADA para publicar**
 
 | Estado | Comprobación | Detalle |
 |---|---|---|
@@ -22,7 +22,7 @@ Decisión: **BLOQUEADA: no publicar**
 | PASS | Lenguaje sencillo: siglas (imagen) | todas explicadas o ninguna |
 | PASS | Lenguaje sencillo: palabras difíciles (imagen) | sin burocracia ni calcos detectados |
 | PASS | Lenguaje sencillo: frases largas | todas ≤ 32 palabras |
-| FAIL | Lenguaje sencillo: revisión del verificador | el texto cambió después de la revisión: el verificador debe revisarlo otra vez |
+| PASS | Lenguaje sencillo: revisión del verificador | respuesta 'sí' de verificador-convocatorias (subagente Sonnet), 2026-12-02, 3.ª revisión sobre el texto definitivo: sí |
 | PASS | Evidencia de popularidad | 2 señales documentadas |
 | PASS | Plazo | 2026-12-15T23:59:00+00:00 (quedan 13 días) |
 | PASS | Duplicados | sin repeticiones en 44 filas de todas las plataformas (URL canónica, topic_key y vídeo; mismo día en otra red permitido) |
