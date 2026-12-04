@@ -3,15 +3,15 @@
 En corto:
 • Qué es: COST (organización europea que apoya la ciencia) financia redes de investigadores, llamadas «COST Actions» en inglés. Duran 4 años y hay de todas las ciencias.
 • Quién: investigadores de universidades, empresas y otras instituciones. Puedes entrar en una red ya creada.
-• Novedad: el 12 de junio de 2026 COST publicó 80 redes nuevas.
-• Qué hacen: escuelas de formación, estancias cortas, talleres y congresos.
+• Novedad: en junio de 2026 COST publicó 80 redes nuevas.
+• Qué hacen: escuelas de formación, visitas cortas a otros centros de investigación, talleres y congresos.
 
-Lo que pocos explican: COST dice que quien vive en otros países del mundo paga su participación con otros fondos. Mira antes «Am I eligible?» (¿puedo participar?): indica qué te pueden reembolsar.
+Lo que pocos explican: COST dice que quien vive en otros países del mundo paga su participación con otros fondos; según tu país, quizá te reembolsen. Mira antes «Am I eligible?» (¿puedo participar?).
 
 Cómo empezar:
-1. Busca una red de tu tema en la web de COST y lee su documento de objetivos.
-2. Elige un grupo de trabajo, pulsa «Apply to join» (solicitar entrar), regístrate en la plataforma e-COST y rellena un formulario corto.
-3. Antes, escribe a quien dirige la red.
+1. Busca una red de tu tema en cost.eu y lee su documento de objetivos.
+2. Elige un grupo de trabajo (equipo de la red), pulsa «Apply to join» (solicitar entrar), regístrate en la plataforma e-COST y rellena un formulario corto.
+3. Si quieres, escribe antes a quien dirige la red.
 
 Cómo unirte (en inglés): https://www.cost.eu/cost-actions/participate-in-an-ongoing-action/
 ¿Puedo participar?: https://www.cost.eu/am-i-eligible/

@@ -13,7 +13,7 @@
    "items": [
     {"icon": "info", "text": "COST es una organización europea que apoya la ciencia. Financia redes de investigadores."},
     {"icon": "check", "text": "Cada red dura 4 años y puede ser de cualquier ciencia."},
-    {"icon": "star", "text": "Organizan escuelas de formación, estancias cortas, talleres y congresos."}
+    {"icon": "star", "text": "Organizan escuelas de formación, visitas cortas a otros centros, talleres y congresos."}
    ]
   },
   {
@@ -21,7 +21,7 @@
    "title": "¿Cómo pides entrar?",
    "items": [
     {"text": "Busca en la web de COST una red de tu tema y lee su documento de objetivos."},
-    {"text": "Elige un grupo de trabajo y pulsa «Apply to join» (solicitar entrar)."},
+    {"text": "Elige un grupo de trabajo (equipo de la red) y pulsa «Apply to join» (solicitar entrar)."},
     {"text": "Regístrate en la plataforma e-COST y rellena un formulario corto."}
    ]
   },
@@ -37,9 +37,9 @@
    "type": "summary",
    "title": "En resumen",
    "items": [
-    {"text": "Puedes entrar en una red de COST ya creada, aunque no ayudaras a crearla."},
+    {"text": "Puedes entrar en una red de COST ya creada, aunque no hayas ayudado a crearla."},
     {"text": "El 12 de junio de 2026 COST publicó 80 redes nuevas."},
-    {"text": "Esta semana: busca una red de tu tema y escribe a quien la dirige."}
+    {"text": "Esta semana: busca una red de tu tema y y, si quieres, escribe a quien la dirige."}
    ],
    "cta": "Más información: cost.eu"
   }
