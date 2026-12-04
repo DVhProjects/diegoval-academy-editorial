@@ -1,0 +1,49 @@
+{
+ "series": "viernes",
+ "kicker": "Research & Career · Programa o red",
+ "cover": {
+  "title": "Únete a una red europea de investigación",
+  "highlight": "red europea",
+  "subtitle": "COST (organización europea) apoya redes de investigadores. Puedes pedir entrar en una ya creada."
+ },
+ "slides": [
+  {
+   "type": "points",
+   "title": "¿Qué es una red COST?",
+   "items": [
+    {"icon": "info", "text": "COST es una organización europea que apoya la ciencia. Financia redes de investigadores."},
+    {"icon": "check", "text": "Cada red dura 4 años y puede ser de cualquier ciencia."},
+    {"icon": "star", "text": "Organizan escuelas de formación, estancias cortas, talleres y congresos."}
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "¿Cómo pides entrar?",
+   "items": [
+    {"text": "Busca en la web de COST una red de tu tema y lee su documento de objetivos."},
+    {"text": "Elige un grupo de trabajo y pulsa «Apply to join» (solicitar entrar)."},
+    {"text": "Regístrate en la plataforma e-COST y rellena un formulario corto."}
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Un consejo importante",
+   "items": [
+    {"icon": "star", "text": "COST dice que quien vive en otros países del mundo paga su participación con otros fondos."},
+    {"icon": "info", "text": "Mira antes «Am I eligible?» (¿puedo participar?) en cost.eu: indica qué te pueden reembolsar."}
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "En resumen",
+   "items": [
+    {"text": "Puedes entrar en una red de COST ya creada, aunque no ayudaras a crearla."},
+    {"text": "El 12 de junio de 2026 COST publicó 80 redes nuevas."},
+    {"text": "Esta semana: busca una red de tu tema y escribe a quien la dirige."}
+   ],
+   "cta": "Más información: cost.eu"
+  }
+ ],
+ "source": "cost.eu",
+ "verified": "2026-12-04"
+}

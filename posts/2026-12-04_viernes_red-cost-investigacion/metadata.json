@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-04",
+ "weekday": "viernes",
+ "type": "research_career",
+ "category": "programa_red",
+ "topic": "Cómo unirse a una red europea de investigación COST ya creada: formulario corto, aunque no la crearas",
+ "topic_key": "cost-red-investigacion-unirse",
+ "primary_url": "https://www.cost.eu/cost-actions/participate-in-an-ongoing-action/",
+ "deadline": null,
+ "verified_date": "2026-12-04",
+ "buffer_channel_id": "6ae0bdf22f1f5ed648eb92f9",
+ "instagram_channel_id": "6ae71fe8e29c69a17126342a",
+ "platforms": [
+  "linkedin",
+  "instagram"
+ ],
+ "format": "image",
+ "series": "viernes",
+ "style_version": 3,
+ "alt_text": "Ficha editorial de DiegoVal Academy, serie Research & Career. Únete a una red europea de investigación. COST (organización europea) apoya redes de investigadores de 4 años; puedes pedir entrar en una ya creada con un registro en línea y un formulario corto. Desde otros países del mundo, cubres tus gastos. Lo que pocos explican: mira la herramienta «Am I eligible?» (¿puedo participar?) de COST. Fuente: cost.eu, verificado el 2026-12-04.",
+ "models_used": {
+  "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
+ },
+ "status": "draft",
+ "instagram": {
+  "format": "carrusel",
+  "format_reason": "Carrusel de 5 imágenes: formato por defecto; explica los pasos para unirse; no hay vídeo oficial en español verificado."
+ }
+}
