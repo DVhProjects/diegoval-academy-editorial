@@ -1,0 +1,76 @@
+{
+ "series": "sabado",
+ "kicker": "Guía práctica · Entender los requisitos",
+ "cover": {
+  "title": "Qué significa B2 en una beca",
+  "highlight": "B2",
+  "subtitle": "B2 (nivel intermedio-alto) es un nivel de idioma, no una nota. Así se lee y se demuestra."
+ },
+ "slides": [
+  {
+   "type": "points",
+   "title": "¿Qué son los niveles A1 a C2?",
+   "items": [
+    {
+     "icon": "info",
+     "text": "Europa ordena el nivel de un idioma en seis niveles, de A1 (el más básico) a C2 (el más alto)."
+    },
+    {
+     "icon": "star",
+     "text": "Entre medias están A2, B1, B2 y C1. No hace falta memorizarlos: mira cuál te piden."
+    },
+    {
+     "icon": "info",
+     "text": "B2: puedes entender clases y charlas, y escribir textos claros y detallados."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "¿Cómo se demuestra el nivel?",
+   "items": [
+    {
+     "text": "Cada máster elige sus exámenes y la nota mínima. No hay una lista única."
+    },
+    {
+     "text": "Ejemplo: un máster europeo pide IELTS (examen de inglés muy común) con 6,5 o más."
+    },
+    {
+     "text": "Ese mismo máster acepta TOEFL (otro examen de inglés) por internet, con 80 puntos."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Un consejo importante",
+   "items": [
+    {
+     "icon": "calendar",
+     "text": "Los exámenes caducan: ese máster no acepta resultados de más de 3 años."
+    },
+    {
+     "icon": "info",
+     "text": "Cuenta los años hasta el plazo de solicitud, no hasta hoy."
+    }
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "En resumen",
+   "items": [
+    {
+     "text": "B2 y C1 (niveles altos) son niveles de idioma, no notas de un examen."
+    },
+    {
+     "text": "Busca «English language requirement» (requisito de inglés) en la web de tu máster."
+    },
+    {
+     "text": "Esta semana: anota qué exámenes acepta un máster y la fecha de tu último examen."
+    }
+   ],
+   "cta": "Más información: europass.europa.eu"
+  }
+ ],
+ "source": "europass.europa.eu",
+ "verified": "2026-12-05"
+}
