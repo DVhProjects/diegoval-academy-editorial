@@ -10,12 +10,17 @@
  "verified_date": "2026-12-05",
  "buffer_channel_id": "6ae0bdf22f1f5ed648eb92f9",
  "instagram_channel_id": "6ae71fe8e29c69a17126342a",
- "platforms": ["linkedin", "instagram"],
+ "platforms": [
+  "linkedin",
+  "instagram"
+ ],
  "format": "image",
  "series": "sabado",
  "style_version": 3,
- "alt_text": "Ficha editorial de DiegoVal Academy, serie Guía práctica. Qué significa B2 en los requisitos de inglés: es un nivel de idioma; B2 es entender clases y textos. Cada máster elige sus exámenes y su nota, por ejemplo IELTS 6,5 o más. Lo que pocos explican: tu examen caduca; un máster europeo no acepta resultados de más de 3 años. Fuente: europass.europa.eu, verificado el 2026-12-05.",
- "models_used": {"investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"},
+ "alt_text": "Ficha editorial de DiegoVal Academy, serie Guía práctica. Qué significa B2 en los requisitos de inglés: es un nivel de idioma; B2 es entender clases y textos. Cada máster elige sus exámenes y su nota, por ejemplo IELTS 6,5 o más. Lo que pocos explican: tu examen puede caducar; un máster de Francia no acepta resultados de más de 3 años. Fuente: europass.europa.eu, verificado el 2026-12-05.",
+ "models_used": {
+  "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
+ },
  "status": "draft",
  "instagram": {
   "format": "carrusel",

@@ -33,10 +33,10 @@
      "text": "Cada máster elige sus exámenes y la nota mínima. No hay una lista única."
     },
     {
-     "text": "Ejemplo: un máster europeo pide IELTS (examen de inglés muy común) con 6,5 o más."
+     "text": "Ejemplo: un máster de Francia pide IELTS (examen de inglés muy común), nota 6,5 o más."
     },
     {
-     "text": "Ese mismo máster acepta TOEFL (otro examen de inglés) por internet, con 80 puntos."
+     "text": "Ese mismo máster acepta TOEFL (otro examen de inglés) por internet, con nota 80."
     }
    ]
   },
@@ -46,7 +46,7 @@
    "items": [
     {
      "icon": "calendar",
-     "text": "Los exámenes caducan: ese máster no acepta resultados de más de 3 años."
+     "text": "Los exámenes pueden caducar: ese máster no acepta resultados de más de 3 años."
     },
     {
      "icon": "info",
@@ -59,7 +59,7 @@
    "title": "En resumen",
    "items": [
     {
-     "text": "B2 y C1 (niveles altos) son niveles de idioma, no notas de un examen."
+     "text": "B2 (intermedio-alto) y C1 (avanzado) son niveles de idioma, no notas de un examen."
     },
     {
      "text": "Busca «English language requirement» (requisito de inglés) en la web de tu máster."

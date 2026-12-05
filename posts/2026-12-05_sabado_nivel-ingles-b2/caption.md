@@ -3,7 +3,7 @@
 En corto:
 • Qué es: Europa ordena el nivel de un idioma en seis niveles, de A1 (el más básico) a C2 (el más alto).
 • B2: puedes entender clases y charlas, leer artículos y escribir textos claros y detallados, según Europass (portal europeo para currículum y estudios).
-• Cómo se demuestra: cada máster fija sus exámenes y su nota mínima. Un máster europeo de energías renovables acepta IELTS (examen de inglés muy común) con 6,5 o más, o TOEFL (otro examen de inglés) por internet con 80.
+• Cómo se demuestra: cada máster fija sus exámenes y su nota mínima. Un máster de Francia sobre energías renovables acepta IELTS (examen de inglés muy común) con 6,5 o más, o TOEFL (otro examen de inglés) por internet, nota 80.
 
 Lo que pocos explican: los exámenes caducan. Ese máster no acepta resultados de más de 3 años, contados hasta el plazo de solicitud.
 

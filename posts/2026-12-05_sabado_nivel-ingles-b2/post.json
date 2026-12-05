@@ -3,7 +3,7 @@
  "kicker": "Guía práctica · Entender los requisitos",
  "issue": "N.º 027 · 5 de diciembre de 2026",
  "headline": "Qué significa B2 en los requisitos de inglés",
- "dek": "B2 (nivel intermedio-alto) es un nivel de idioma que piden muchas becas. Así se demuestra.",
+ "dek": "B2 (nivel intermedio-alto) es un nivel de idioma que piden algunas becas y másteres. Así se demuestra.",
  "highlight": {
   "label": "La idea clave",
   "value": "B2: entiendes clases y textos",
@@ -20,12 +20,12 @@
   },
   {
    "label": "Ejemplo",
-   "value": "IELTS (examen de inglés) 6,5 o más"
+   "value": "IELTS (examen de inglés): nota 6,5 o más"
   }
  ],
  "tip": {
   "label": "Lo que pocos explican",
-  "text": "Tu examen caduca: un máster europeo no acepta resultados de más de 3 años."
+  "text": "Tu examen puede caducar: un máster de Francia no acepta resultados de más de 3 años."
  },
  "source": "europass.europa.eu",
  "verified": "2026-12-05"
