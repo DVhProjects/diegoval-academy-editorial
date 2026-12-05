@@ -1,0 +1,55 @@
+{
+  "channelId": "6ae71fe8e29c69a17126342a",
+  "schedulingType": "automatic",
+  "text": "¿Una beca te pide inglés «B2 (nivel intermedio-alto)» y no sabes qué es? 🗣️\n\nEs un nivel de idioma, no una nota.\n\n✅ Hay seis niveles, de A1 (el más básico) a C2 (el más alto)\n✅ Cada máster elige sus exámenes y su nota mínima\n✅ Los exámenes pueden caducar: un máster de Francia no acepta resultados de más de 3 años\n\nEsta semana: anota qué exámenes acepta un máster y la fecha de tu último examen. Información oficial en europass.europa.eu\n\nVerificado el: 2026-12-05\n\n#Becas #Máster #Inglés #DiegoValAcademy",
+  "assets": [
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/ca8b1e1c70423a66cdd420c99520252225f55d04/posts/2026-12-05_sabado_nivel-ingles-b2/slide-1.png",
+        "metadata": {
+          "altText": "Portada: Qué significa B2 en una beca B2 (nivel intermedio-alto) es un nivel de idioma, no una nota. Así se lee y se demuestra."
+        }
+      }
+    },
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/ca8b1e1c70423a66cdd420c99520252225f55d04/posts/2026-12-05_sabado_nivel-ingles-b2/slide-2.png",
+        "metadata": {
+          "altText": "¿Qué son los niveles A1 a C2?. Europa ordena el nivel de un idioma en seis niveles, de A1 (el más básico) a C2 (el más alto). Entre medias hay otros cuatro niveles. No hace falta memorizarlos: mira cuál te piden. B2: puedes entender clases y charlas, y escribir textos claros y detallados."
+        }
+      }
+    },
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/ca8b1e1c70423a66cdd420c99520252225f55d04/posts/2026-12-05_sabado_nivel-ingles-b2/slide-3.png",
+        "metadata": {
+          "altText": "¿Cómo se demuestra el nivel?. Cada máster elige sus exámenes y la nota mínima. No hay una lista única. Ejemplo: un máster de Francia pide IELTS (examen de inglés muy común), nota 6,5 o más. Ese mismo máster acepta TOEFL (otro examen de inglés) por internet, con nota 80."
+        }
+      }
+    },
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/ca8b1e1c70423a66cdd420c99520252225f55d04/posts/2026-12-05_sabado_nivel-ingles-b2/slide-4.png",
+        "metadata": {
+          "altText": "Un consejo importante. Los exámenes pueden caducar: ese máster no acepta resultados de más de 3 años. Cuenta los años hasta el plazo de solicitud, no hasta hoy."
+        }
+      }
+    },
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/ca8b1e1c70423a66cdd420c99520252225f55d04/posts/2026-12-05_sabado_nivel-ingles-b2/slide-5.png",
+        "metadata": {
+          "altText": "En resumen. B2 (intermedio-alto) y C1 (avanzado) son niveles de idioma, no notas de un examen. Busca «English language requirement» (requisito de inglés) en la web de tu máster. Esta semana: anota qué exámenes acepta un máster y la fecha de tu último examen. Más información: europass.europa.eu"
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+    }
+  },
+  "mode": "customScheduled",
+  "dueAt": "2026-12-05T11:00:00+01:00"
+}
