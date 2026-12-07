@@ -1,0 +1,32 @@
+{
+ "series": "miercoles",
+ "kicker": "Oportunidad · Máster o doctorado en Alemania",
+ "issue": "N.º 028 · 7 de diciembre de 2026",
+ "headline": "Beca alemana para máster o doctorado",
+ "dek": "Una fundación alemana paga 992 euros al mes en un máster. Piden saber alemán.",
+ "highlight": {
+  "label": "Plazo para solicitar",
+  "value": "1 mar 2027",
+  "note": "El portal abre el 15 de enero de 2027"
+ },
+ "facts": [
+  {
+   "label": "Máster",
+   "value": "992 € al mes + hasta 10 000 € de matrícula"
+  },
+  {
+   "label": "Doctorado",
+   "value": "1 500 € al mes"
+  },
+  {
+   "label": "Pide",
+   "value": "Alemán nivel B2 (intermedio-alto)"
+  }
+ ],
+ "tip": {
+  "label": "Lo que pocos explican",
+  "text": "Los documentos y las entrevistas son en alemán. Pide certificado de nivel B2 (alemán intermedio-alto)."
+ },
+ "source": "boell.de",
+ "verified": "2026-12-07"
+}

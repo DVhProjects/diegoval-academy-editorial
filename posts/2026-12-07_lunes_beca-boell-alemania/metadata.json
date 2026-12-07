@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-07",
+  "weekday": "lunes",
+  "type": "oportunidad",
+  "category": "beca_master",
+  "topic": "Beca de la Fundación Heinrich Böll para un máster o doctorado en Alemania: 992 euros al mes, hace falta alemán",
+  "topic_key": "boell-stiftung-becas-2027",
+  "primary_url": "https://www.boell.de/en/scholarships",
+  "deadline": "2027-03-01",
+  "verified_date": "2026-12-07",
+  "buffer_channel_id": "6ae0bdf22f1f5ed648eb92f9",
+  "instagram_channel_id": "6ae71fe8e29c69a17126342a",
+  "platforms": [
+    "linkedin",
+    "instagram"
+  ],
+  "call_status": "proxima_confirmada",
+  "opens_on": "2027-01-15",
+  "popularity_evidence": [
+    {
+      "criterio": "respaldo gubernamental/institucional",
+      "evidencia": "Para estudiantes de fuera de la UE la beca se financia con el Ministerio Federal de Asuntos Exteriores de Alemania; la fundación apoya hasta 1 600 estudiantes",
+      "url": "https://www.boell.de/en/2025/05/14/financial-support"
+    },
+    {
+      "criterio": "portal oficial",
+      "evidencia": "Convocatoria 2027 publicada en la web oficial, con ventana de solicitud del 15 de enero al 1 de marzo de 2027",
+      "url": "https://www.boell.de/en/scholarships"
+    },
+    {
+      "criterio": "programa para estudiantes internacionales",
+      "evidencia": "Hasta 100 becados para estudiantes internacionales, sobre todo de países en desarrollo",
+      "url": "https://www.boell.de/en/2026/03/26/about-us-and-candidates-we-seek"
+    }
+  ],
+  "audience_fit": "Hispanohablantes de fuera de la UE con carrera terminada fuera de Alemania, interesados en máster o doctorado allí y con alemán B2 (o dispuestos a conseguirlo).",
+  "alt_text": "Ficha editorial de DiegoVal Academy, serie Oportunidad. Beca alemana para máster o doctorado: 992 euros al mes en un máster y 1 500 en un doctorado, más hasta 10 000 euros de matrícula. Plazo: 1 de marzo de 2027; el portal abre el 15 de enero. Piden certificado de alemán de nivel B2 (intermedio-alto). Lo que pocos explican: los documentos y las entrevistas son en alemán. Fuente: boell.de, verificado el 2026-12-07.",
+  "models_used": {
+    "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
+  },
+  "style_version": 3,
+  "format": "image",
+  "status": "draft",
+  "series": "miercoles",
+  "instagram": {
+    "format": "carrusel",
+    "format_reason": "Carrusel de 5 imágenes: explica requisitos y pasos; no hay vídeo oficial verificado.",
+    "plain_language_check": {
+      "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+      "answer": "sí",
+      "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-07, 2.ª revisión (la 1.ª fue «no»: matrícula, B2 y admisión sin explicar; corregido y confirmado «sí»; retoques menores de redacción posteriores recomendados por el propio verificador)",
+      "checked_text_sha256": "a26217707f82d5dd457adf34481d50c7d334b6b5ed803ad73777361bd31fc74d"
+    }
+  },
+  "plain_language_check": {
+    "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+    "answer": "sí",
+    "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-07, 2.ª revisión (la 1.ª fue «no»: matrícula, B2 y admisión sin explicar; corregido y confirmado «sí»; retoques menores de redacción posteriores recomendados por el propio verificador)",
+    "checked_text_sha256": "0ef3b91b16b9356990d674e31273a8b27469e430ac5554ee0196c8f005029e77"
+  }
+}

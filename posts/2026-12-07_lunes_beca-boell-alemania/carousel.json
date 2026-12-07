@@ -1,0 +1,79 @@
+{
+ "series": "miercoles",
+ "kicker": "Oportunidad · Alemania",
+ "cover": {
+  "title": "Beca alemana para un máster o un doctorado",
+  "highlight": "Beca alemana",
+  "subtitle": "Una fundación alemana paga cada mes. Piden saber alemán. Plazo: 1 de marzo de 2027."
+ },
+ "slides": [
+  {
+   "type": "points",
+   "title": "¿Qué es esta beca?",
+   "items": [
+    {
+     "icon": "info",
+     "text": "Es una beca de la Fundación Heinrich Böll, de Berlín, para estudiar un máster o un doctorado en Alemania."
+    },
+    {
+     "icon": "euro",
+     "text": "Máster: 992 euros al mes. También pueden devolverte la matrícula (lo que cuesta estudiar), hasta 10 000 euros al año."
+    },
+    {
+     "icon": "euro",
+     "text": "Doctorado: 1 500 euros al mes. También pueden devolverte la matrícula, hasta 10 000 euros al año."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Quién puede pedirla y cómo",
+   "items": [
+    {
+     "text": "Personas de fuera de la Unión Europea que terminaron la carrera en otro país. Hasta 100 becados internacionales."
+    },
+    {
+     "text": "Buscan personas que se interesen por la sociedad y la política. Tienen prioridad quienes vienen de países en desarrollo."
+    },
+    {
+     "text": "Crea una cuenta en la web de la fundación, sube tus documentos y envía la solicitud. Hay tres fases, con entrevistas."
+    },
+    {
+     "text": "El portal abre el 15 de enero y cierra el 1 de marzo de 2027."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Un consejo importante",
+   "items": [
+    {
+     "icon": "globe",
+     "text": "Piden certificado de alemán de nivel B2 (intermedio-alto). Los documentos y las entrevistas son en alemán."
+    },
+    {
+     "icon": "calendar",
+     "text": "En máster, demuestra que una universidad te aceptó, a más tardar en la entrevista final. En doctorado, después."
+    }
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "En resumen",
+   "items": [
+    {
+     "text": "Beca alemana: 992 euros al mes en un máster y 1 500 en un doctorado."
+    },
+    {
+     "text": "Portal abierto del 15 de enero al 1 de marzo de 2027."
+    },
+    {
+     "text": "Esta semana: mira si tienes un certificado de alemán B2 y busca un examen."
+    }
+   ],
+   "cta": "Más información: boell.de"
+  }
+ ],
+ "source": "boell.de",
+ "verified": "2026-12-07"
+}
