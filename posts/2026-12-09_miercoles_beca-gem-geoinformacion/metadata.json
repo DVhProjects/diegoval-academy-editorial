@@ -10,22 +10,51 @@
   "verified_date": "2026-12-09",
   "buffer_channel_id": "6ae0bdf22f1f5ed648eb92f9",
   "instagram_channel_id": "6ae71fe8e29c69a17126342a",
-  "platforms": ["linkedin", "instagram"],
+  "platforms": [
+    "linkedin",
+    "instagram"
+  ],
   "call_status": "abierta",
   "popularity_evidence": [
-    {"criterio": "respaldo institucional/UE", "evidencia": "Beca Erasmus Mundus Joint Master (programa de la Unión Europea), con matrícula y seguro pagados por el programa", "url": "https://www.gem-msc.eu/apply-to-gem/finances/"},
-    {"criterio": "consorcio de universidades", "evidencia": "Título doble de cuatro universidades europeas (Twente, Lund, UCLouvain, Tartu)", "url": "https://www.gem-msc.eu/about-gem-msc/programme-overview/"},
-    {"criterio": "ediciones previas documentadas", "evidencia": "Convocatoria con plantilla de CV 'gem-2026' y admisiones por cohortes; portal abierto desde el 1 de octubre de 2026", "url": "https://www.gem-msc.eu/apply-to-gem/"}
+    {
+      "criterio": "respaldo institucional/UE",
+      "evidencia": "Beca Erasmus Mundus Joint Master (programa de la Unión Europea), con matrícula y seguro pagados por el programa",
+      "url": "https://www.gem-msc.eu/apply-to-gem/finances/"
+    },
+    {
+      "criterio": "consorcio de universidades",
+      "evidencia": "Título doble de cuatro universidades europeas (Twente, Lund, UCLouvain, Tartu)",
+      "url": "https://www.gem-msc.eu/about-gem-msc/programme-overview/"
+    },
+    {
+      "criterio": "ediciones previas documentadas",
+      "evidencia": "Convocatoria con plantilla de CV 'gem-2026' y admisiones por cohortes; portal abierto desde el 1 de octubre de 2026",
+      "url": "https://www.gem-msc.eu/apply-to-gem/"
+    }
   ],
   "audience_fit": "Hispanohablantes con carrera de 3+ años en geografía, ambiente, ingeniería o informática, con examen de inglés, que quieren un máster financiado en Europa; sin requisito de nacionalidad publicado.",
   "alt_text": "Ficha editorial de DiegoVal Academy, serie Oportunidad. Máster europeo de mapas y satélites de dos años, con beca de 1 400 euros al mes y matrícula pagada. Plazo: 15 de enero de 2027, hasta las 23:59 (hora de Europa central). Piden examen de inglés, por ejemplo IELTS 6,5. Lo que pocos explican: el examen debe estar hecho antes del plazo y no puede tener más de 2 años. Fuente: gem-msc.eu, verificado el 2026-12-09.",
-  "models_used": {"investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"},
+  "models_used": {
+    "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
+  },
   "style_version": 3,
   "format": "image",
   "status": "draft",
   "series": "miercoles",
   "instagram": {
     "format": "carrusel",
-    "format_reason": "Carrusel de 5 imágenes: explica requisitos y pasos; no hay vídeo oficial verificado."
+    "format_reason": "Carrusel de 5 imágenes: explica requisitos y pasos; no hay vídeo oficial verificado.",
+    "plain_language_check": {
+      "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+      "answer": "sí",
+      "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-09, 3.ª revisión (1.ª y 2.ª fueron «no»: siglas, notas mínimas y ranking sin explicar; corregido y confirmado «sí»)",
+      "checked_text_sha256": "9d39dd168f87a4f3de002705803f8d4429e0a1d2b43f0e0001866832bcc20859"
+    }
+  },
+  "plain_language_check": {
+    "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+    "answer": "sí",
+    "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-09, 3.ª revisión (1.ª y 2.ª fueron «no»: siglas, notas mínimas y ranking sin explicar; corregido y confirmado «sí»)",
+    "checked_text_sha256": "07889bd152f0884489f5f2299509df882da54506eb81432d4e611b79431765b7"
   }
 }

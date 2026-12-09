@@ -1,5 +1,5 @@
 {
-  "carousel_json_sha256": "2fcfe2cd60a235c79f10014ca4f774f32e41bd9c08a8830cc6fc2f18265e34fe",
+  "carousel_json_sha256": "1a11e70dc90abb29c45a5cd3566355146f453b7c8bc8d8257267a0e8354f256c",
   "size": [
     1080,
     1350
@@ -7,8 +7,8 @@
   "slides": {
     "slide-1.png": "7a9f37f2531d26f70116f518f3e4dcc0f2128c22f32c175d35983bd7d426af14",
     "slide-2.png": "ee1bfca2c136f21f43259128788d6c97ee3239967fc6b3632b2828c8c7ee887f",
-    "slide-3.png": "e543d9d4e175adcc81e388df45eca695e7d7ad1e9ce60d441becb7ec4850f6e2",
-    "slide-4.png": "e60c7dc8dff6d231917f9683c50d8f0fe8e9f81c3b8c0a5124eaf304baac15b9",
+    "slide-3.png": "75decb5b166cc9867dfbee4fcab46a60dbb59e7c1c0724f026663cc76e5b044c",
+    "slide-4.png": "404ce08b108de1b95e6f7129aa435d95cad7bad76893f5736def9a7baf8f22fe",
     "slide-5.png": "1d32cfbf01a3b78da0d38404dbf9007da6403901e8f50dfae5ba9b1b8d7c2e66"
   }
 }
