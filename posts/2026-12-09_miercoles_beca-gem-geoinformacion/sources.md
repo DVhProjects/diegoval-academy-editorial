@@ -36,3 +36,7 @@ ABIERTA (portal abierto desde 2026-10-01); plazo 2027-01-15 23:59 CET: 37 días 
 - EPFL (sin año, plazo 15 dic < 7 días), Mundus MAPP, Euroculture, Eiffel, SI, NOHA, Radboud, Böll: ya publicadas o descartadas por radar.
 ## Vídeos evaluados
 Página oficial y portada de GEM: no enlazan ningún vídeo ("None found"). Sin vídeo oficial verificable → carrusel/imagen.
+
+## Notas añadidas 2026-12-09
+- Admisión: "ranked among the top 10,000 universities worldwide by the Webometrics Ranking of World Universities"; "First Class or Upper Second Class (2.1) Bachelor's degree, or an internationally recognised equivalent"; campos relevantes: "Geography, Geoinformatics, ... Environmental Sciences ... Civil or Environmental Engineering, Computer Science".
+- Finanzas: la ayuda mensual cubre alojamiento y gastos de vida, viaje, material (ver /finances/).
