@@ -1,0 +1,32 @@
+{
+ "series": "miercoles",
+ "kicker": "Oportunidad · Máster en Europa",
+ "issue": "N.º 029 · 9 de diciembre de 2026",
+ "headline": "Máster europeo de mapas y satélites, con beca",
+ "dek": "Dos años en dos países europeos. La beca da 1 400 euros al mes y paga la matrícula (lo que cuesta estudiar).",
+ "highlight": {
+  "label": "Plazo para solicitar",
+  "value": "15 ene 2027",
+  "note": "Hasta las 23:59, hora de Berlín o Madrid"
+ },
+ "facts": [
+  {
+   "label": "Beca",
+   "value": "1 400 € al mes, hasta 24 meses"
+  },
+  {
+   "label": "Matrícula",
+   "value": "Pagada por el programa"
+  },
+  {
+   "label": "Pide",
+   "value": "Examen de inglés, nota 6,5"
+  }
+ ],
+ "tip": {
+  "label": "Lo que pocos explican",
+  "text": "Haz el examen de inglés antes del 15 de enero. No puede tener más de 2 años."
+ },
+ "source": "gem-msc.eu",
+ "verified": "2026-12-09"
+}

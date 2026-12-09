@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "weekday": "miercoles",
+  "type": "oportunidad",
+  "category": "beca_master",
+  "topic": "Máster Erasmus Mundus GEM (geoinformación y observación de la Tierra) cohorte 2027-2029: beca de 1 400 euros al mes, plazo 15 de enero de 2027",
+  "topic_key": "gem-msc-geoinformacion-2027",
+  "primary_url": "https://www.gem-msc.eu/apply-to-gem/",
+  "deadline": "2027-01-15T23:59:00+01:00",
+  "verified_date": "2026-12-09",
+  "buffer_channel_id": "6ae0bdf22f1f5ed648eb92f9",
+  "instagram_channel_id": "6ae71fe8e29c69a17126342a",
+  "platforms": ["linkedin", "instagram"],
+  "call_status": "abierta",
+  "popularity_evidence": [
+    {"criterio": "respaldo institucional/UE", "evidencia": "Beca Erasmus Mundus Joint Master (programa de la Unión Europea), con matrícula y seguro pagados por el programa", "url": "https://www.gem-msc.eu/apply-to-gem/finances/"},
+    {"criterio": "consorcio de universidades", "evidencia": "Título doble de cuatro universidades europeas (Twente, Lund, UCLouvain, Tartu)", "url": "https://www.gem-msc.eu/about-gem-msc/programme-overview/"},
+    {"criterio": "ediciones previas documentadas", "evidencia": "Convocatoria con plantilla de CV 'gem-2026' y admisiones por cohortes; portal abierto desde el 1 de octubre de 2026", "url": "https://www.gem-msc.eu/apply-to-gem/"}
+  ],
+  "audience_fit": "Hispanohablantes con carrera de 3+ años en geografía, ambiente, ingeniería o informática, con examen de inglés, que quieren un máster financiado en Europa; sin requisito de nacionalidad publicado.",
+  "alt_text": "Ficha editorial de DiegoVal Academy, serie Oportunidad. Máster europeo de mapas y satélites de dos años, con beca de 1 400 euros al mes y matrícula pagada. Plazo: 15 de enero de 2027, hasta las 23:59 (hora de Europa central). Piden examen de inglés, por ejemplo IELTS 6,5. Lo que pocos explican: el examen debe estar hecho antes del plazo y no puede tener más de 2 años. Fuente: gem-msc.eu, verificado el 2026-12-09.",
+  "models_used": {"investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"},
+  "style_version": 3,
+  "format": "image",
+  "status": "draft",
+  "series": "miercoles",
+  "instagram": {
+    "format": "carrusel",
+    "format_reason": "Carrusel de 5 imágenes: explica requisitos y pasos; no hay vídeo oficial verificado."
+  }
+}

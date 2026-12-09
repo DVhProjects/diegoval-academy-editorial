@@ -1,0 +1,79 @@
+{
+ "series": "miercoles",
+ "kicker": "Oportunidad · Máster en Europa",
+ "cover": {
+  "title": "Máster europeo de mapas y satélites, con beca",
+  "highlight": "con beca",
+  "subtitle": "Dos años en dos países europeos. Plazo: 15 de enero de 2027."
+ },
+ "slides": [
+  {
+   "type": "points",
+   "title": "¿Qué es este máster?",
+   "items": [
+    {
+     "icon": "info",
+     "text": "Es un máster de dos años sobre mapas digitales e imágenes de satélite, para cuidar el medio ambiente. Se llama GEM."
+    },
+    {
+     "icon": "globe",
+     "text": "Cada año se estudia en un país europeo distinto: Países Bajos, Suecia, Bélgica o Estonia, según la especialidad."
+    },
+    {
+     "icon": "euro",
+     "text": "La beca da 1 400 euros al mes, hasta 24 meses, y paga la matrícula (lo que cuesta estudiar) y el seguro."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Quién puede pedirla y cómo",
+   "items": [
+    {
+     "text": "Una carrera de tres años o más, con notas altas (piden un «2.1», del sistema británico)."
+    },
+    {
+     "text": "Tu universidad debe estar entre las 10 000 mejores del mundo. Sirve geografía, ingeniería o ciencias."
+    },
+    {
+     "text": "Elige una de las cuatro especialidades y rellena el formulario por internet. La solicitud a la beca va incluida."
+    },
+    {
+     "text": "Plazo: 15 de enero de 2027, hasta las 23:59 (hora de Berlín o Madrid)."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Un consejo importante",
+   "items": [
+    {
+     "icon": "globe",
+     "text": "Haz antes del 15 de enero el examen de inglés IELTS y saca 6,5. No puede tener más de 2 años."
+    },
+    {
+     "icon": "calendar",
+     "text": "Casa, comida, viaje y visado salen de los 1 400 euros al mes."
+    }
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "En resumen",
+   "items": [
+    {
+     "text": "Máster de dos años en Europa, con beca de 1 400 euros al mes."
+    },
+    {
+     "text": "Plazo: 15 de enero de 2027, hasta las 23:59 (hora de Berlín o Madrid)."
+    },
+    {
+     "text": "Esta semana: mira si tienes el examen de inglés IELTS y reserva uno si no."
+    }
+   ],
+   "cta": "Más información: gem-msc.eu"
+  }
+ ],
+ "source": "gem-msc.eu",
+ "verified": "2026-12-09"
+}
