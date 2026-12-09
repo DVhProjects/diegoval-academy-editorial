@@ -1,6 +1,6 @@
 # Validación — 2026-12-09_miercoles_beca-gem-geoinformacion
 
-Ejecutado: 2026-12-09T07:10:25+01:00
+Ejecutado: 2026-12-09T07:10:34+01:00
 Decisión: **BLOQUEADA: no publicar**
 
 | Estado | Comprobación | Detalle |
