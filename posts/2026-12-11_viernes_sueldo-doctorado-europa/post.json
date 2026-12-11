@@ -1,0 +1,32 @@
+{
+ "series": "viernes",
+ "kicker": "Research & Career · Carrera de doctorado",
+ "issue": "N.º 030 · 11 de diciembre de 2026",
+ "headline": "¿Cuánto cobra un doctorando en Europa?",
+ "dek": "Depende del país: en unos el doctorado es un empleo con contrato y en otros, una beca.",
+ "highlight": {
+  "label": "La idea clave",
+  "value": "Contrato o beca",
+  "note": "Pregunta cuál es antes de elegir país"
+ },
+ "facts": [
+  {
+   "label": "Con contrato",
+   "value": "Dinamarca 58 014 €; Países Bajos 36 708 €"
+  },
+  {
+   "label": "Con beca",
+   "value": "España 24 360 €; Portugal 15 116 €"
+  },
+  {
+   "label": "Ojo",
+   "value": "Euros al año, antes de impuestos"
+  }
+ ],
+ "tip": {
+  "label": "Lo que pocos explican",
+  "text": "No mires solo la cifra: pregunta por seguridad social (salud y pensión) y vacaciones pagadas."
+ },
+ "source": "eurodoc.net",
+ "verified": "2026-12-11"
+}

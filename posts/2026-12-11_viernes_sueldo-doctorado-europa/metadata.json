@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-11",
+ "weekday": "viernes",
+ "type": "research_career",
+ "category": "carrera_phd",
+ "topic": "Cuánto cobra un doctorando en Europa: depende de si el doctorado es un empleo con contrato o una beca (informe de Eurodoc 2024-2025)",
+ "topic_key": "sueldo-doctorado-europa-eurodoc",
+ "primary_url": "https://www.eurodoc.net/news/2026/new-data-on-the-remuneration-for-doctoral-candidates-across-europe-still-a-long-way-to-go",
+ "deadline": null,
+ "verified_date": "2026-12-11",
+ "buffer_channel_id": "6ae0bdf22f1f5ed648eb92f9",
+ "instagram_channel_id": "6ae71fe8e29c69a17126342a",
+ "platforms": [
+  "linkedin",
+  "instagram"
+ ],
+ "format": "image",
+ "series": "viernes",
+ "style_version": 3,
+ "alt_text": "Ficha editorial de DiegoVal Academy, serie Research & Career. ¿Cuánto cobra un doctorando en Europa? Depende del país: en unos es un empleo con contrato y en otros, una beca. Con contrato: Dinamarca 58 014 euros al año; Países Bajos 36 708. Con beca: España 24 360; Portugal 15 116. Son euros al año, antes de impuestos. Lo que pocos explican: pregunta también por seguridad social, pensión y vacaciones pagadas. Fuente: eurodoc.net, verificado el 2026-12-11.",
+ "models_used": {
+  "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
+ },
+ "status": "draft",
+ "instagram": {
+  "format": "carrusel",
+  "format_reason": "Carrusel de 5 imágenes: formato por defecto; compara cifras y da pasos sencillos; no hay vídeo oficial verificado."
+ }
+}

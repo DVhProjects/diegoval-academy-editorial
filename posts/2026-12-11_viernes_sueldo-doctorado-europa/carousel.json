@@ -1,0 +1,76 @@
+{
+ "series": "viernes",
+ "kicker": "Research & Career · Carrera de doctorado",
+ "cover": {
+  "title": "¿Cuánto cobra un doctorando en Europa?",
+  "highlight": "cobra",
+  "subtitle": "Depende del país: en unos el doctorado es un empleo con contrato y en otros, una beca."
+ },
+ "slides": [
+  {
+   "type": "points",
+   "title": "Contrato o beca: ¿cuánto es?",
+   "items": [
+    {
+     "icon": "info",
+     "text": "Con contrato (un empleo con sueldo): Dinamarca 58 014; Países Bajos 36 708; Suecia, 33 719 a 35 959."
+    },
+    {
+     "icon": "check",
+     "text": "Con beca (una ayuda, con menos derechos): España 24 360; Portugal 15 116; Hungría 4 615."
+    },
+    {
+     "icon": "star",
+     "text": "Son euros al año, antes de impuestos, de 2024 y 2025."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Cómo compararlo",
+   "items": [
+    {
+     "text": "Abre una oferta de doctorado y mira si dice «contrato» (employment contract) o «beca» (scholarship)."
+    },
+    {
+     "text": "Pregunta qué incluye: seguridad social (ayuda pública de salud y pensión) y vacaciones pagadas."
+    },
+    {
+     "text": "Busca tu país de interés en el informe de Eurodoc."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Un consejo importante",
+   "items": [
+    {
+     "icon": "star",
+     "text": "No mires solo la cifra. Eurodoc (organización de doctorandos) pide mirar también pensión y vacaciones."
+    },
+    {
+     "icon": "info",
+     "text": "En Alemania (55 557 € a jornada completa) muchos contratos son de jornada parcial: lo que cobras puede ser menos."
+    }
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "En resumen",
+   "items": [
+    {
+     "text": "Un doctorado en Europa puede ser un empleo con sueldo o una beca."
+    },
+    {
+     "text": "Las cifras cambian mucho: de 58 014 € en Dinamarca a 4 615 € en Hungría."
+    },
+    {
+     "text": "Esta semana: en una oferta de doctorado, busca si dice «contrato» o «beca»."
+    }
+   ],
+   "cta": "Más información: eurodoc.net"
+  }
+ ],
+ "source": "eurodoc.net",
+ "verified": "2026-12-11"
+}
