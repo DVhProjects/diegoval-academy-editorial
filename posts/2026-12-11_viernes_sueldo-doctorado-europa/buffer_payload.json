@@ -1,0 +1,17 @@
+{
+  "channelId": "6ae0bdf22f1f5ed648eb92f9",
+  "schedulingType": "automatic",
+  "text": "¿Cuánto cobra un doctorando en Europa? Depende del país y de si tienes contrato o beca.\n\nEn corto:\n• Qué es: Eurodoc (organización europea de doctorandos) publicó en septiembre de 2026 un informe sobre 27 países.\n• Dos modelos: en unos países es un empleo, con sueldo y seguridad social (ayuda pública de salud y pensión). En otros es una beca: una ayuda sin contrato de trabajo, que a veces da menos derechos.\n• Con contrato (euros al año, antes de impuestos): Dinamarca 58 014; Países Bajos 36 708; Suecia, entre 33 719 y 35 959, según la universidad.\n• Con beca: España 24 360; Portugal 15 116; Hungría 4 615.\n• Alemania: 55 557 a jornada completa, pero muchos contratos son de jornada parcial.\n\nLo que pocos explican: no mires solo la cifra. Eurodoc pide mirar también pensión y vacaciones pagadas. Algunos reciben menos o nada.\n\nCómo empezar:\n1. En una oferta de doctorado, busca si dice «contrato» (employment contract) o «beca» (scholarship).\n2. Pregunta qué incluye: seguridad social, pensión, vacaciones.\n\nNoticia de Eurodoc (en inglés): https://www.eurodoc.net/news/2026/new-data-on-the-remuneration-for-doctoral-candidates-across-europe-still-a-long-way-to-go\nInforme (en inglés): https://zenodo.org/records/22809708\n\nVerificado el: 2026-12-11\n\n#Doctorado #Europa #Investigación",
+  "assets": [
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/f58f1bb04aec7b32cacde742b047f582549c91c2/posts/2026-12-11_viernes_sueldo-doctorado-europa/post.png",
+        "metadata": {
+          "altText": "Ficha editorial de DiegoVal Academy, serie Research & Career. ¿Cuánto cobra un doctorando en Europa? Depende del país: en unos es un empleo con contrato y en otros, una beca. Con contrato: Dinamarca 58 014 euros al año; Países Bajos 36 708. Con beca: España 24 360; Portugal 15 116. Son euros al año, antes de impuestos. Lo que pocos explican: pregunta también por seguridad social, pensión y vacaciones pagadas. Fuente: eurodoc.net, verificado el 2026-12-11."
+        }
+      }
+    }
+  ],
+  "mode": "customScheduled",
+  "dueAt": "2026-12-11T12:30:00+01:00"
+}
