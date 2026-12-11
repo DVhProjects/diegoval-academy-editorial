@@ -13,11 +13,11 @@
    "items": [
     {
      "icon": "info",
-     "text": "Con contrato (un empleo con sueldo): Dinamarca 58 014; Países Bajos 36 708; Suecia, 33 719 a 35 959."
+     "text": "Con contrato (empleo con sueldo): Dinamarca 58 014; Países Bajos 36 708; Suecia 33 719 a 35 959, según la universidad."
     },
     {
      "icon": "check",
-     "text": "Con beca (una ayuda, con menos derechos): España 24 360; Portugal 15 116; Hungría 4 615."
+     "text": "Con beca (una ayuda, sin contrato de trabajo): España 24 360; Portugal 15 116; Hungría 4 615."
     },
     {
      "icon": "star",
@@ -36,7 +36,7 @@
      "text": "Pregunta qué incluye: seguridad social (ayuda pública de salud y pensión) y vacaciones pagadas."
     },
     {
-     "text": "Busca tu país de interés en el informe de Eurodoc."
+     "text": "Busca tu país en el informe de Eurodoc (organización europea de doctorandos); el enlace está en el texto."
     }
    ]
   },
