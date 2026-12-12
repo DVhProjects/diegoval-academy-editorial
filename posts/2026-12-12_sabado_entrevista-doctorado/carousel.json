@@ -1,0 +1,76 @@
+{
+ "series": "sabado",
+ "kicker": "Guía práctica · Entrevista útil",
+ "cover": {
+  "title": "Entrevista de doctorado: qué esperar",
+  "highlight": "Entrevista",
+  "subtitle": "Es una charla para ver si encajas con el doctorado y con quien te dirigirá. Así se prepara."
+ },
+ "slides": [
+  {
+   "type": "points",
+   "title": "¿Para qué es la entrevista?",
+   "items": [
+    {
+     "icon": "info",
+     "text": "La universidad quiere saber si encajas con el doctorado y si puedes hacer investigación."
+    },
+    {
+     "icon": "star",
+     "text": "También es tu oportunidad: ves si quien te dirigirá la tesis (tu supervisor) es buena opción para ti."
+    },
+    {
+     "icon": "info",
+     "text": "Suele ser una charla con un grupo de profesores. Puede estar quien te dirigiría."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "¿Qué te preguntan y cómo te preparas?",
+   "items": [
+    {
+     "text": "Te preguntan por tus estudios y por qué quieres hacer un doctorado."
+    },
+    {
+     "text": "También preguntan sobre tu tema de investigación."
+    },
+    {
+     "text": "Lee el trabajo de quien te dirigiría y del grupo. Muestra ganas y constancia."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Un consejo importante",
+   "items": [
+    {
+     "icon": "calendar",
+     "text": "Si te proponen para una beca, puede haber otra entrevista aparte, o varias."
+    },
+    {
+     "icon": "info",
+     "text": "Pregunta qué entrevistas habrá y con quién."
+    }
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "En resumen",
+   "items": [
+    {
+     "text": "La entrevista comprueba si encajas, y tú compruebas si encajas con ellos."
+    },
+    {
+     "text": "Prepara tu historia: estudios, motivos y tema."
+    },
+    {
+     "text": "Esta semana: lee dos trabajos recientes de quien te dirigiría y escribe tres preguntas para hacerle."
+    }
+   ],
+   "cta": "Más información: se.manchester.ac.uk"
+  }
+ ],
+ "source": "se.manchester.ac.uk",
+ "verified": "2026-12-12"
+}

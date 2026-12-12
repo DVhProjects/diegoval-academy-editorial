@@ -1,0 +1,32 @@
+{
+ "series": "sabado",
+ "kicker": "Guía práctica · Entrevista útil",
+ "issue": "N.º 028 · 12 de diciembre de 2026",
+ "headline": "Entrevista de doctorado: qué esperar",
+ "dek": "Es una charla para ver si encajas con el doctorado y con quien te dirigirá.",
+ "highlight": {
+  "label": "La idea clave",
+  "value": "También tú compruebas si encajas",
+  "note": "Es una conversación en los dos sentidos"
+ },
+ "facts": [
+  {
+   "label": "Formato",
+   "value": "Charla con un grupo de profesores"
+  },
+  {
+   "label": "Preguntas",
+   "value": "Tus estudios y por qué quieres investigar"
+  },
+  {
+   "label": "Prepárate",
+   "value": "Lee el trabajo de quien te dirigirá"
+  }
+ ],
+ "tip": {
+  "label": "Lo que pocos explican",
+  "text": "Si te proponen para una beca, puede haber otra entrevista aparte."
+ },
+ "source": "se.manchester.ac.uk",
+ "verified": "2026-12-12"
+}
