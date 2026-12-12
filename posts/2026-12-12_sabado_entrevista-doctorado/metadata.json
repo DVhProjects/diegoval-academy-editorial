@@ -17,13 +17,25 @@
  "format": "image",
  "series": "sabado",
  "style_version": 3,
- "alt_text": "Ficha editorial de DiegoVal Academy, serie Guía práctica. Entrevista de doctorado: qué esperar. Es una charla con un grupo de profesores para ver si encajas con el doctorado y con quien te dirigirá; también tú compruebas si encajas. Preguntan por tus estudios y por qué quieres investigar. Lo que pocos explican: si te proponen para una beca, puede haber otra entrevista aparte. Fuente: se.manchester.ac.uk, verificado el 2026-12-12.",
+ "alt_text": "Ficha editorial de DiegoVal Academy, serie Guía práctica. Entrevista de doctorado: qué esperar. Es una charla con un grupo de profesores para ver si encajas con el doctorado y con quien te dirigirá; también tú compruebas si encajas. Preguntan por tus estudios y por qué quieres investigar. Lo que pocos explican: si la universidad te propone para una beca, puede haber otra entrevista aparte. Fuente: se.manchester.ac.uk, verificado el 2026-12-12.",
  "models_used": {
   "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
  },
  "status": "draft",
  "instagram": {
   "format": "carrusel",
-  "format_reason": "Carrusel de 5 imágenes: formato por defecto; explica el tema paso a paso; no hay vídeo oficial verificado."
+  "format_reason": "Carrusel de 5 imágenes: formato por defecto; explica el tema paso a paso; no hay vídeo oficial verificado.",
+  "plain_language_check": {
+   "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+   "answer": "sí",
+   "reviewer": "verificador-convocatorias (subagente), 2026-12-12, respuesta «sí»; después solo se aplicaron sus 3 sugerencias menores (motivación en vez de constancia; «la universidad te propone»; «examen escrito»), sin términos nuevos",
+   "checked_text_sha256": "5e126d52c299dea736c3e218508641055124f5dd1344cc669fbc43e553042122"
+  }
+ },
+ "plain_language_check": {
+  "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+  "answer": "sí",
+  "reviewer": "verificador-convocatorias (subagente), 2026-12-12, respuesta «sí»; después solo se aplicaron sus 3 sugerencias menores (motivación en vez de constancia; «la universidad te propone»; «examen escrito»), sin términos nuevos",
+  "checked_text_sha256": "ae9ba7e5f328334fc5e8d9b34d86fd76571e4e95b9c9c344fbf779b936473769"
  }
 }
