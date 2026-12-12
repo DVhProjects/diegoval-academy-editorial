@@ -1,0 +1,55 @@
+{
+  "channelId": "6ae71fe8e29c69a17126342a",
+  "schedulingType": "automatic",
+  "text": "¿Te citaron a una entrevista de doctorado? 🎤\n\nEs una charla, no un examen escrito.\n\n✅ La universidad ve si encajas con el doctorado\n✅ Tú ves si quien te dirigirá es buena opción\n✅ Si la universidad te propone para una beca, puede haber otra entrevista aparte\n\nEsta semana: lee dos trabajos recientes de quien te dirigiría y escribe tres preguntas para hacerle. Guía oficial de la Universidad de Mánchester en se.manchester.ac.uk\n\nVerificado el: 2026-12-12\n\n#Doctorado #Entrevista #Europa #DiegoValAcademy",
+  "assets": [
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/4d50e3ee5cfa8f998afeedb590ef5a0e3d023285/posts/2026-12-12_sabado_entrevista-doctorado/slide-1.png",
+        "metadata": {
+          "altText": "Portada: Entrevista de doctorado: qué esperar Es una charla para ver si encajas con el doctorado y con quien te dirigirá. Así se prepara."
+        }
+      }
+    },
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/4d50e3ee5cfa8f998afeedb590ef5a0e3d023285/posts/2026-12-12_sabado_entrevista-doctorado/slide-2.png",
+        "metadata": {
+          "altText": "¿Para qué es la entrevista?. La universidad quiere saber si encajas con el doctorado y si puedes hacer investigación. También es tu oportunidad: ves si quien te dirigirá la tesis (tu supervisor) es buena opción para ti. Suele ser una charla con un grupo de profesores. Puede estar quien te dirigiría."
+        }
+      }
+    },
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/4d50e3ee5cfa8f998afeedb590ef5a0e3d023285/posts/2026-12-12_sabado_entrevista-doctorado/slide-3.png",
+        "metadata": {
+          "altText": "¿Qué te preguntan y cómo te preparas?. Te preguntan por tus estudios y por qué quieres hacer un doctorado. También preguntan sobre tu tema de investigación. Lee el trabajo de quien te dirigiría y del grupo. Muestra ganas y motivación."
+        }
+      }
+    },
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/4d50e3ee5cfa8f998afeedb590ef5a0e3d023285/posts/2026-12-12_sabado_entrevista-doctorado/slide-4.png",
+        "metadata": {
+          "altText": "Un consejo importante. Si la universidad te propone para una beca, puede haber otra entrevista aparte, o varias. Pregunta qué entrevistas habrá y con quién."
+        }
+      }
+    },
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/4d50e3ee5cfa8f998afeedb590ef5a0e3d023285/posts/2026-12-12_sabado_entrevista-doctorado/slide-5.png",
+        "metadata": {
+          "altText": "En resumen. La entrevista comprueba si encajas, y tú compruebas si encajas con ellos. Prepara tu historia: estudios, motivos y tema. Esta semana: lee dos trabajos recientes de quien te dirigiría y escribe tres preguntas para hacerle. Más información: se.manchester.ac.uk"
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+    }
+  },
+  "mode": "customScheduled",
+  "dueAt": "2026-12-12T11:00:00+01:00"
+}
