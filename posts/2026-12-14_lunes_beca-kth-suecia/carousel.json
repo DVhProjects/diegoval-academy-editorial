@@ -1,0 +1,79 @@
+{
+ "series": "miercoles",
+ "kicker": "Oportunidad · Máster en Suecia",
+ "cover": {
+  "title": "Beca de Suecia para pagar la matrícula de un máster",
+  "highlight": "pagar la matrícula",
+  "subtitle": "La universidad KTH, de Suecia. Plazo: 15 de enero de 2027."
+ },
+ "slides": [
+  {
+   "type": "points",
+   "title": "¿Qué es esta beca?",
+   "items": [
+    {
+     "icon": "info",
+     "text": "KTH (universidad técnica de Suecia) tiene una beca que puede pagar la matrícula (lo que cuesta estudiar) de tu máster."
+    },
+    {
+     "icon": "euro",
+     "text": "Cubre la matrícula del primer y del segundo año."
+    },
+    {
+     "icon": "globe",
+     "text": "No paga la vida diaria: casa, comida y viajes los pagas tú."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Quién puede pedirla y cómo",
+   "items": [
+    {
+     "text": "Es para quien tiene que pagar matrícula: en general, personas de fuera de la Unión Europea."
+    },
+    {
+     "text": "Primero solicita el máster en universityadmissions.se (web de Suecia para pedir un máster). Pon KTH primero."
+    },
+    {
+     "text": "Paga la solicitud: 900 coronas suecas, salvo si eres de la Unión Europea, Noruega, Islandia, Liechtenstein o Suiza."
+    },
+    {
+     "text": "Después rellena el formulario de la beca en la web de KTH. Plazo: 15 de enero de 2027."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Un consejo importante",
+   "items": [
+    {
+     "icon": "info",
+     "text": "Si el máster de KTH no va en primer lugar de tu lista, no puedes pedir la beca."
+    },
+    {
+     "icon": "calendar",
+     "text": "Mucha competencia: en 2026 fueron elegidas 65 de 718 personas aceptadas en un máster."
+    }
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "En resumen",
+   "items": [
+    {
+     "text": "Beca de Suecia que paga la matrícula del máster, no la vida diaria."
+    },
+    {
+     "text": "Plazo: 15 de enero de 2027."
+    },
+    {
+     "text": "Esta semana: elige el máster de KTH que quieres y mira sus requisitos."
+    }
+   ],
+   "cta": "Más información: kth.se"
+  }
+ ],
+ "source": "kth.se",
+ "verified": "2026-12-14"
+}

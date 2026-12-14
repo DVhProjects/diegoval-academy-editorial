@@ -1,0 +1,32 @@
+{
+ "series": "miercoles",
+ "kicker": "Oportunidad · Máster en Suecia",
+ "issue": "N.º 031 · 14 de diciembre de 2026",
+ "headline": "Beca de Suecia para pagar la matrícula de un máster",
+ "dek": "KTH (universidad técnica de Suecia) puede pagar tu matrícula (lo que cuesta estudiar). No paga la vida diaria.",
+ "highlight": {
+  "label": "Plazo para solicitar",
+  "value": "15 ene 2027",
+  "note": "La web no publica la hora"
+ },
+ "facts": [
+  {
+   "label": "Para quién",
+   "value": "Quien paga matrícula"
+  },
+  {
+   "label": "No cubre",
+   "value": "Casa, comida ni viajes"
+  },
+  {
+   "label": "Orden",
+   "value": "Primero el máster, luego la beca"
+  }
+ ],
+ "tip": {
+  "label": "Lo que pocos explican",
+  "text": "Puedes elegir hasta 4 másteres. Pon el de KTH en primer lugar, o no podrás pedir la beca."
+ },
+ "source": "kth.se",
+ "verified": "2026-12-14"
+}
