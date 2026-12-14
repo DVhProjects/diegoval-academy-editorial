@@ -43,6 +43,18 @@
   "series": "miercoles",
   "instagram": {
     "format": "carrusel",
-    "format_reason": "Carrusel de 5 imágenes: explica qué cubre la beca y los pasos; no hay vídeo oficial verificado."
+    "format_reason": "Carrusel de 5 imágenes: explica qué cubre la beca y los pasos; no hay vídeo oficial verificado.",
+    "plain_language_check": {
+      "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+      "answer": "sí",
+      "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-14, 4.ª revisión: «sí» explícito sobre imagen, carrusel y captions (1.ª-3.ª fueron «no»: matrícula, primera opción, tasa y «quién» sin explicar; corregido)",
+      "checked_text_sha256": "1daf20deba6a9b76265a970855148d836b9e71112eb8b3531aed7a98425414f8"
+    }
+  },
+  "plain_language_check": {
+    "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+    "answer": "sí",
+    "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-14, 4.ª revisión: «sí» explícito sobre imagen, carrusel y captions (1.ª-3.ª fueron «no»: matrícula, primera opción, tasa y «quién» sin explicar; corregido)",
+    "checked_text_sha256": "017982a5fc2fb41df39ee834a6b3adc0c1f325b838aae24ebb405add4fe77b55"
   }
 }
