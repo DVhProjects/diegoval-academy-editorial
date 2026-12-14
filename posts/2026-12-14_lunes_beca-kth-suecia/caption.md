@@ -3,11 +3,11 @@
 En corto:
 • Qué es: paga la matrícula (lo que cuesta estudiar) del primer y del segundo año de un máster.
 • No cubre: casa, comida ni viajes.
-• Quién: quien tiene que pagar matrícula en Suecia. No vale para algunos másteres conjuntos europeos.
+• Quién: quien no estudia gratis en Suecia. No vale para algunos másteres conjuntos europeos.
 • Antes: haber solicitado el máster de KTH como primera opción y pagado el coste de solicitud (900 coronas suecas, salvo si eres de la Unión Europea, Noruega, Islandia, Liechtenstein o Suiza).
 • Plazo: 15 de enero de 2027 (la web no dice la hora). Resultados: 1 de abril de 2027.
 
-Por qué es conocida: hay mucha competencia: en 2026 se propuso para la beca a 65 de 718 personas aceptadas en un máster.
+Por qué es conocida: hay mucha competencia. En 2026 se propuso para la beca a 65 de 718 personas aceptadas en un máster.
 
 Lo que pocos explican: al solicitar puedes elegir hasta 4 másteres. Pon el de KTH en primer lugar, o no podrás pedir la beca.
 
