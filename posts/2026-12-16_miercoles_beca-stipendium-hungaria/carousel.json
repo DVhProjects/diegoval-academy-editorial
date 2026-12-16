@@ -1,0 +1,79 @@
+{
+ "series": "miercoles",
+ "kicker": "Oportunidad · Estudiar en Hungría",
+ "cover": {
+  "title": "Beca de Hungría: estudia sin pagar matrícula",
+  "highlight": "sin pagar matrícula",
+  "subtitle": "Un grado o un máster. Plazo: 15 de enero de 2027."
+ },
+ "slides": [
+  {
+   "type": "points",
+   "title": "¿Qué es esta beca?",
+   "items": [
+    {
+     "icon": "info",
+     "text": "Es una beca del Gobierno de Hungría para estudiar un grado o un máster en sus universidades."
+    },
+    {
+     "icon": "euro",
+     "text": "Paga la matrícula (lo que cuesta estudiar). Da 43 700 forintos al mes (moneda de Hungría; unos 120 euros)."
+    },
+    {
+     "icon": "globe",
+     "text": "También da residencia o 40 000 forintos al mes para el alquiler. No cubre el coste completo de vivir allí."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Quién puede pedirla y cómo",
+   "items": [
+    {
+     "text": "Es para países con acuerdo con Hungría, como México, Colombia, Perú o Chile. Tu país debe proponerte."
+    },
+    {
+     "text": "Escribe a la oficina de tu país que gestiona la beca y pregunta sus fechas y papeles."
+    },
+    {
+     "text": "Elige hasta 2 programas en apply.stipendiumhungaricum.hu y sube tus documentos."
+    },
+    {
+     "text": "Plazo: 15 de enero de 2027, a las 14:00 (hora de Europa central)."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Un consejo importante",
+   "items": [
+    {
+     "icon": "info",
+     "text": "Además de subir tu solicitud a Hungría, envíala a la oficina de tu país. Si tu país no te propone, no entras."
+    },
+    {
+     "icon": "calendar",
+     "text": "Mucha gente la pide: en 2026 hubo 113 390 solicitudes."
+    }
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "En resumen",
+   "items": [
+    {
+     "text": "Beca de Hungría: matrícula pagada y una ayuda para vivir."
+    },
+    {
+     "text": "Plazo: 15 de enero de 2027, a las 14:00."
+    },
+    {
+     "text": "Esta semana: busca si tu país está en la lista y escribe a su oficina."
+    }
+   ],
+   "cta": "Más información: stipendiumhungaricum.hu"
+  }
+ ],
+ "source": "stipendiumhungaricum.hu",
+ "verified": "2026-12-16"
+}

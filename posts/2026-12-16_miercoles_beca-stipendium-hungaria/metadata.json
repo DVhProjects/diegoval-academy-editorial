@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-16",
+  "weekday": "miercoles",
+  "type": "oportunidad",
+  "category": "beca_grado_master",
+  "topic": "Beca Stipendium Hungaricum (Hungría) para grado y máster: plazo 15 de enero de 2027",
+  "topic_key": "stipendium-hungaricum-2027-2028",
+  "primary_url": "https://stipendiumhungaricum.hu/apply/",
+  "deadline": "2027-01-15T14:00:00+01:00",
+  "verified_date": "2026-12-16",
+  "buffer_channel_id": "6ae0bdf22f1f5ed648eb92f9",
+  "instagram_channel_id": "6ae71fe8e29c69a17126342a",
+  "platforms": [
+    "linkedin",
+    "instagram"
+  ],
+  "call_status": "abierta",
+  "popularity_evidence": [
+    {
+      "criterio": "respaldo gubernamental",
+      "evidencia": "Programa del Ministerio de Asuntos Exteriores de Hungría, coordinado por Tempus Public Foundation, con unos 100 países socios",
+      "url": "https://stipendiumhungaricum.hu/apply/"
+    },
+    {
+      "criterio": "ediciones previas documentadas",
+      "evidencia": "Lanzado en 2013; 113 390 solicitudes recibidas en 2026",
+      "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
+    },
+    {
+      "criterio": "presencia en portal oficial",
+      "evidencia": "31 universidades y unos 900 programas en lenguas extranjeras para 2027/28",
+      "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
+    }
+  ],
+  "audience_fit": "Hispanohablantes de países con acuerdo con Hungría (México, Colombia, Perú, Chile, Argentina, Ecuador…) que quieren un grado o máster casi siempre en inglés; la ayuda mensual es pequeña.",
+  "alt_text": "Ficha editorial de DiegoVal Academy, serie Oportunidad. Beca del Gobierno de Hungría para estudiar un grado o un máster sin pagar matrícula; da una ayuda mensual y residencia o ayuda para el alquiler. Tu país debe proponerte. Plazo: 15 de enero de 2027, a las 14:00 (hora de Europa central). Lo que pocos explican: envía también tu solicitud a la oficina de tu país. Fuente: stipendiumhungaricum.hu, verificado el 2026-12-16.",
+  "models_used": {
+    "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
+  },
+  "style_version": 3,
+  "format": "image",
+  "status": "draft",
+  "series": "miercoles",
+  "instagram": {
+    "format": "carrusel",
+    "format_reason": "Carrusel de 5 imágenes: explica qué cubre la beca y los pasos; no hay vídeo oficial verificado."
+  }
+}

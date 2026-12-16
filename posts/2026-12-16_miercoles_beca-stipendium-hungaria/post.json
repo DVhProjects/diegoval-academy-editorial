@@ -1,0 +1,32 @@
+{
+ "series": "miercoles",
+ "kicker": "Oportunidad · Estudiar en Hungría",
+ "issue": "N.º 032 · 16 de diciembre de 2026",
+ "headline": "Beca de Hungría: estudia sin pagar matrícula",
+ "dek": "El Gobierno húngaro paga la matrícula de un grado o máster. Tu país debe proponerte.",
+ "highlight": {
+  "label": "Plazo para solicitar",
+  "value": "15 ene 2027",
+  "note": "A las 14:00, hora de Europa central"
+ },
+ "facts": [
+  {
+   "label": "Paga",
+   "value": "Matrícula, ayuda al mes y casa"
+  },
+  {
+   "label": "Para quién",
+   "value": "Países con acuerdo, como México"
+  },
+  {
+   "label": "Primero",
+   "value": "Tu país debe proponerte"
+  }
+ ],
+ "tip": {
+  "label": "Lo que pocos explican",
+  "text": "Además de subir tu solicitud a Hungría, envíala a la oficina de tu país. Puede tener otras fechas."
+ },
+ "source": "stipendiumhungaricum.hu",
+ "verified": "2026-12-16"
+}
