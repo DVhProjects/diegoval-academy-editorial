@@ -4,7 +4,7 @@
  "cover": {
   "title": "Beca de Hungría: estudia sin pagar matrícula",
   "highlight": "sin pagar matrícula",
-  "subtitle": "Un grado o un máster. Plazo: 15 de enero de 2027."
+  "subtitle": "Una carrera o un máster. Plazo: 15 de enero de 2027."
  },
  "slides": [
   {
@@ -13,7 +13,7 @@
    "items": [
     {
      "icon": "info",
-     "text": "Es una beca del Gobierno de Hungría para estudiar un grado o un máster en sus universidades."
+     "text": "Es una beca del Gobierno de Hungría para estudiar una carrera (grado) o un máster en sus universidades."
     },
     {
      "icon": "euro",
@@ -21,7 +21,7 @@
     },
     {
      "icon": "globe",
-     "text": "También da residencia o 40 000 forintos al mes para el alquiler. No cubre el coste completo de vivir allí."
+     "text": "También da residencia (alojamiento de la universidad) o 40 000 forintos al mes de alquiler."
     }
    ]
   },
@@ -33,7 +33,7 @@
      "text": "Es para países con acuerdo con Hungría, como México, Colombia, Perú o Chile. Tu país debe proponerte."
     },
     {
-     "text": "Escribe a la oficina de tu país que gestiona la beca y pregunta sus fechas y papeles."
+     "text": "Busca en stipendiumhungaricum.hu a la entidad de tu país que propone candidatos. Pregúntale fechas y papeles."
     },
     {
      "text": "Elige hasta 2 programas en apply.stipendiumhungaricum.hu y sube tus documentos."
@@ -49,7 +49,7 @@
    "items": [
     {
      "icon": "info",
-     "text": "Además de subir tu solicitud a Hungría, envíala a la oficina de tu país. Si tu país no te propone, no entras."
+     "text": "Envía tu solicitud también a esa entidad de tu país. Si tu país no te propone, no entras."
     },
     {
      "icon": "calendar",
@@ -68,7 +68,7 @@
      "text": "Plazo: 15 de enero de 2027, a las 14:00."
     },
     {
-     "text": "Esta semana: busca si tu país está en la lista y escribe a su oficina."
+     "text": "Esta semana: mira si tu país está en la lista y busca la entidad que propone candidatos."
     }
    ],
    "cta": "Más información: stipendiumhungaricum.hu"
