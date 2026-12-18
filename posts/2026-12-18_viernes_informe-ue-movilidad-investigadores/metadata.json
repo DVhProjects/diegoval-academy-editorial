@@ -17,11 +17,11 @@
   "format": "image",
   "series": "viernes",
   "style_version": 3,
-  "alt_text": "Ficha editorial de DiegoVal Academy, serie Research & Career. Europa gana investigadores con experiencia, no jóvenes. Un informe oficial de la Unión Europea dice que llegan más investigadores con más de 10 años de experiencia; entre los jóvenes se van más de los que llegan. 45 % menos investigadores se fueron de Europa a Estados Unidos entre 2023 y 2025. Cerca del 20 % tenía un contrato temporal en 2022. Fuente: research-and-innovation.ec.europa.eu, verificado el 2026-12-18.",
+  "alt_text": "Ficha editorial de DiegoVal Academy, serie Research & Career. Europa gana investigadores con experiencia, no jóvenes. Un informe oficial de la Unión Europea dice que llegan más investigadores con 10 años de experiencia o más; entre los jóvenes se van más de los que llegan. 45 % menos investigadores se fueron de Europa a Estados Unidos entre 2023 y 2025. En 2022, cerca del 20 % tenía un contrato temporal y sin seguridad de continuar. Fuente: research-and-innovation.ec.europa.eu, verificado el 2026-12-18.",
   "models_used": {
     "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
   },
-  "status": "draft",
+  "status": "scheduled",
   "instagram": {
     "format": "carrusel",
     "format_reason": "Carrusel de 5 imágenes: formato por defecto; resume cifras del informe y pasos sencillos; no hay vídeo oficial verificado.",
@@ -30,12 +30,14 @@
       "answer": "sí",
       "reviewer": "verificador-convocatorias (subagente), 2026-12-18; tercera lectura con respuesta «sí»",
       "checked_text_sha256": "38ceb1881c8ba3e168efcb9276d4566f34047d28b4fc962497608a61aa15f80c"
-    }
+    },
+    "buffer_post_id": "6b24cd5f081fd37b14a6f184"
   },
   "plain_language_check": {
     "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
     "answer": "sí",
     "reviewer": "verificador-convocatorias (subagente), 2026-12-18; tercera lectura con respuesta «sí»",
     "checked_text_sha256": "440f93e02533ecd23facad4b10f30eedb6ff92910c65f87c6e6826f79bf3a5de"
-  }
+  },
+  "buffer_post_id": "6b24cd5593eccca857b6d1b8"
 }

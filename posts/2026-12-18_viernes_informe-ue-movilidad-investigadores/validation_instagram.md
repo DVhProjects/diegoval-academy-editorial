@@ -1,6 +1,6 @@
 # Validación Instagram — 2026-12-18_viernes_informe-ue-movilidad-investigadores
 
-Ejecutado: 2026-12-18T07:05:49+01:00
+Ejecutado: 2026-12-18T07:06:07+01:00
 Decisión: **APROBADA para publicar**
 
 | Estado | Comprobación | Detalle |

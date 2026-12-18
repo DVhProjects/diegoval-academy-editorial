@@ -1,6 +1,6 @@
 # Validación — 2026-12-18_viernes_informe-ue-movilidad-investigadores
 
-Ejecutado: 2026-12-18T07:05:48+01:00
+Ejecutado: 2026-12-18T07:06:06+01:00
 Decisión: **APROBADA para publicar**
 
 | Estado | Comprobación | Detalle |
