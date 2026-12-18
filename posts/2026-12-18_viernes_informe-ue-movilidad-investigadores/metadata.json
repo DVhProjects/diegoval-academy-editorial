@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-18",
+  "weekday": "viernes",
+  "type": "research_career",
+  "category": "tendencia_europea",
+  "topic": "Europa atrae más investigadores con experiencia, pero no a los jóvenes: lo que dice el informe oficial de la Comisión Europea de 2026",
+  "topic_key": "informe-comision-investigadores-europa-2026",
+  "primary_url": "https://research-and-innovation.ec.europa.eu/knowledge-publications-tools-and-data/publications/all-publications/science-research-and-innovation-performance-eu-2026-report_en",
+  "deadline": null,
+  "verified_date": "2026-12-18",
+  "buffer_channel_id": "6ae0bdf22f1f5ed648eb92f9",
+  "instagram_channel_id": "6ae71fe8e29c69a17126342a",
+  "platforms": [
+    "linkedin",
+    "instagram"
+  ],
+  "format": "image",
+  "series": "viernes",
+  "style_version": 3,
+  "alt_text": "Ficha editorial de DiegoVal Academy, serie Research & Career. Europa gana investigadores con experiencia, no jóvenes. Un informe oficial de la Unión Europea dice que llegan más investigadores con más de 10 años de experiencia; entre los jóvenes se van más de los que llegan. 45 % menos investigadores se fueron de Europa a Estados Unidos entre 2023 y 2025. Cerca del 20 % tenía un contrato temporal en 2022. Fuente: research-and-innovation.ec.europa.eu, verificado el 2026-12-18.",
+  "models_used": {
+    "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
+  },
+  "status": "draft",
+  "instagram": {
+    "format": "carrusel",
+    "format_reason": "Carrusel de 5 imágenes: formato por defecto; resume cifras del informe y pasos sencillos; no hay vídeo oficial verificado.",
+    "plain_language_check": {
+      "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+      "answer": "sí",
+      "reviewer": "verificador-convocatorias (subagente), 2026-12-18; tercera lectura con respuesta «sí»",
+      "checked_text_sha256": "38ceb1881c8ba3e168efcb9276d4566f34047d28b4fc962497608a61aa15f80c"
+    }
+  },
+  "plain_language_check": {
+    "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+    "answer": "sí",
+    "reviewer": "verificador-convocatorias (subagente), 2026-12-18; tercera lectura con respuesta «sí»",
+    "checked_text_sha256": "440f93e02533ecd23facad4b10f30eedb6ff92910c65f87c6e6826f79bf3a5de"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "carousel_json_sha256": "a1d262c9035db4740620f71fc3630cf1c6852582ed1aaaf556d7e2d1a8c2f9fe",
+  "size": [
+    1080,
+    1350
+  ],
+  "slides": {
+    "slide-1.png": "e4da8146aa9469e41cb9a41fb9c569c252a091d934132f5ff794eb63bbeaa78e",
+    "slide-2.png": "a3d8e5e999353b3bc2dc8b05f63b320277c8f54dc298d064a9a985409a6c01e0",
+    "slide-3.png": "9586d6e5c54ee7e6297dd618e5e4d22fa6d570245ef8727d0e8ac66d06bf42ab",
+    "slide-4.png": "f62115ac968bc4b2cf33a4d250714be9ea29b73d9405b6af27f9fd6a5be14c36",
+    "slide-5.png": "ca9296aa012a56be78d4af04521a0712416f884e19b56d25bacdbb4f58a59018"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "series": "viernes",
+  "kicker": "Research & Career · Tendencia europea",
+  "cover": {
+    "title": "Europa gana investigadores con experiencia, pero no jóvenes",
+    "highlight": "jóvenes",
+    "subtitle": "Un informe oficial de la Unión Europea explica qué cambió entre 2023 y 2025."
+  },
+  "slides": [
+    {
+      "type": "points",
+      "title": "¿Qué dice el informe?",
+      "items": [
+        {
+          "icon": "info",
+          "text": "Los investigadores que se fueron de Europa a Estados Unidos bajaron un 45 % entre 2023 y 2025."
+        },
+        {
+          "icon": "check",
+          "text": "En 2025, por primera vez, quienes salen de China prefieren Europa antes que Estados Unidos."
+        },
+        {
+          "icon": "star",
+          "text": "Llegan más investigadores con 10 años de experiencia o más. Entre los jóvenes, suelen irse más de los que llegan."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Qué puedes hacer tú",
+      "items": [
+        {
+          "text": "En una oferta de doctorado o de investigación, mira cuánto dura el contrato."
+        },
+        {
+          "text": "Pregunta qué pasa cuando termina."
+        },
+        {
+          "text": "Guarda el informe oficial (enlace en el texto) para consultar las cifras."
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Un consejo importante",
+      "items": [
+        {
+          "icon": "star",
+          "text": "En 2022, cerca del 20 % de los investigadores en Europa tenía un contrato temporal y sin seguridad de continuar."
+        },
+        {
+          "icon": "info",
+          "text": "Pasa en especial justo después del doctorado. Pregunta cuánto dura cada contrato."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "En resumen",
+      "items": [
+        {
+          "text": "Europa gana investigadores con 10 años de experiencia o más."
+        },
+        {
+          "text": "Entre los jóvenes, suelen irse más de los que llegan."
+        },
+        {
+          "text": "Esta semana: en una oferta, mira cuánto dura el contrato."
+        }
+      ],
+      "cta": "Más información: research-and-innovation.ec.europa.eu"
+    }
+  ],
+  "source": "research-and-innovation.ec.europa.eu",
+  "verified": "2026-12-18"
+}
