@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-19",
+ "weekday": "sabado",
+ "type": "educativo",
+ "category": "entender_requisitos",
+ "topic": "Permiso de residencia para estudiar un máster en Suecia: cuándo pedirlo y qué hay que demostrar",
+ "topic_key": "permiso-residencia-estudiar-suecia",
+ "primary_url": "https://migrationsverket.se/English/Private-individuals/Studying-in-Sweden/Higher-education/Residence-permit-for-higher-education.html",
+ "deadline": null,
+ "verified_date": "2026-12-19",
+ "buffer_channel_id": "6ae0bdf22f1f5ed648eb92f9",
+ "instagram_channel_id": "6ae71fe8e29c69a17126342a",
+ "platforms": [
+  "linkedin",
+  "instagram"
+ ],
+ "format": "image",
+ "series": "sabado",
+ "style_version": 3,
+ "alt_text": "Ficha editorial de DiegoVal Academy, serie Guía práctica. Permiso para estudiar en Suecia: si no eres de la Unión Europea, lo necesitas antes de viajar y se pide al recibir la admisión. Hay que demostrar 10 656 coronas suecas al mes; la tasa es de 1 500 coronas suecas para adultos. Lo que pocos explican: si tu máster cobra matrícula, págala antes; sin ese pago no cuentas como admitido. Fuente: migrationsverket.se, verificado el 2026-12-19.",
+ "models_used": {
+  "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
+ },
+ "status": "draft",
+ "instagram": {
+  "format": "carrusel",
+  "format_reason": "Carrusel de 5 imágenes: formato por defecto; explica el trámite paso a paso; no hay vídeo oficial verificado.",
+  "plain_language_check": {
+   "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+   "answer": "sí",
+   "reviewer": "verificador-convocatorias (subagente), 2026-12-19, 2.ª revisión «sí» (1.ª «no»: faltaba explicar UE/EEE, matrícula y extracto bancario; corregido)",
+   "checked_text_sha256": "e78ae8a82b66966cb106ab1e50005bfe6340f6517f0433c144001788dca4283b"
+  }
+ },
+ "plain_language_check": {
+  "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+  "answer": "sí",
+  "reviewer": "verificador-convocatorias (subagente), 2026-12-19, 2.ª revisión «sí» (1.ª «no»: faltaba explicar UE/EEE, matrícula y extracto bancario; corregido)",
+  "checked_text_sha256": "00f8ea4327f1d251522cc7079a776bd7892caf416bbb68e0ad83b1c303815964"
+ }
+}

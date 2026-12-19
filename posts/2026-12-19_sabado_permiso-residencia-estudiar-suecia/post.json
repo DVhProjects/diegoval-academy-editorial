@@ -1,0 +1,32 @@
+{
+ "series": "sabado",
+ "kicker": "Guía práctica · Entender los requisitos",
+ "issue": "N.º 034 · 19 de diciembre de 2026",
+ "headline": "Permiso para estudiar en Suecia",
+ "dek": "Si tu país no es de la Unión Europea ni de Noruega, Islandia o Liechtenstein, lo pides antes de viajar.",
+ "highlight": {
+  "label": "La idea clave",
+  "value": "Primero el permiso, después el viaje",
+  "note": "Caso de un máster en Suecia"
+ },
+ "facts": [
+  {
+   "label": "Cuándo",
+   "value": "Al recibir tu admisión (y pagar matrícula)"
+  },
+  {
+   "label": "Dinero",
+   "value": "Demuestra 10 656 coronas suecas al mes"
+  },
+  {
+   "label": "Coste",
+   "value": "Tasa de 1 500 coronas suecas (adultos)"
+  }
+ ],
+ "tip": {
+  "label": "Lo que pocos explican",
+  "text": "Si tu máster cobra matrícula (el precio), págala antes: sin ese pago no cuentas como admitido."
+ },
+ "source": "migrationsverket.se",
+ "verified": "2026-12-19"
+}

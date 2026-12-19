@@ -1,0 +1,76 @@
+{
+ "series": "sabado",
+ "kicker": "Guía práctica · Entender los requisitos",
+ "cover": {
+  "title": "Permiso para estudiar en Suecia",
+  "highlight": "Permiso",
+  "subtitle": "Si no eres de la Unión Europea (ni de Noruega, Islandia o Liechtenstein), se pide antes de viajar."
+ },
+ "slides": [
+  {
+   "type": "points",
+   "title": "¿Quién necesita el permiso?",
+   "items": [
+    {
+     "icon": "info",
+     "text": "Si no eres de la Unión Europea, Noruega, Islandia ni Liechtenstein, casi siempre necesitas un permiso de residencia."
+    },
+    {
+     "icon": "star",
+     "text": "Es un documento que te deja vivir en Suecia mientras estudias un máster."
+    },
+    {
+     "icon": "info",
+     "text": "Si vas a estudiar menos de tres meses, no se pide este permiso."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "¿Cuándo y cómo se pide?",
+   "items": [
+    {
+     "text": "Pídelo en cuanto recibas la carta de admisión. Lo recomienda la agencia sueca de migración."
+    },
+    {
+     "text": "El permiso debe estar concedido antes de viajar a Suecia."
+    },
+    {
+     "text": "Prepara un extracto del banco que muestre que tienes dinero para vivir. Máximo 4 meses antes del inicio del permiso."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Un consejo importante",
+   "items": [
+    {
+     "icon": "calendar",
+     "text": "Si tu máster cobra matrícula (el precio del curso), págala antes de pedir el permiso."
+    },
+    {
+     "icon": "info",
+     "text": "Solo cuentas como admitido cuando ya la has pagado."
+    }
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "En resumen",
+   "items": [
+    {
+     "text": "Debes demostrar al menos 10 656 coronas suecas al mes (si lo pides en 2026)."
+    },
+    {
+     "text": "La tasa es de 1 500 coronas suecas para adultos y no se devuelve si te dicen que no."
+    },
+    {
+     "text": "Esta semana: mira en tu carta de admisión la fecha de inicio y si hay que pagar matrícula."
+    }
+   ],
+   "cta": "Más información: migrationsverket.se"
+  }
+ ],
+ "source": "migrationsverket.se",
+ "verified": "2026-12-19"
+}
