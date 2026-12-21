@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-21",
+  "weekday": "lunes",
+  "type": "oportunidad",
+  "category": "beca_master",
+  "topic": "Beca de la Universidad de Twente (Países Bajos) para un año de máster: de 3 000 a 22 000 euros, plazo 1 de abril de 2027",
+  "topic_key": "twente-scholarship-2027-2028",
+  "primary_url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+  "deadline": "2027-04-01T16:00:00+02:00",
+  "verified_date": "2026-12-21",
+  "buffer_channel_id": "6ae0bdf22f1f5ed648eb92f9",
+  "instagram_channel_id": "6ae71fe8e29c69a17126342a",
+  "platforms": [
+    "linkedin",
+    "instagram"
+  ],
+  "call_status": "abierta",
+  "popularity_evidence": [
+    {
+      "criterio": "respaldo institucional",
+      "evidencia": "Beca oficial de la Universidad de Twente (universidad pública de Países Bajos)",
+      "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/"
+    },
+    {
+      "criterio": "presencia en portal oficial de estudio",
+      "evidencia": "Listada en el buscador oficial de becas de la universidad, con ciclo 2027/28 explícito",
+      "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/"
+    }
+  ],
+  "audience_fit": "Estudiantes hispanohablantes de fuera de la UE con notas muy altas que quieren un máster en Países Bajos; es una ayuda parcial que no paga la matrícula.",
+  "alt_text": "Ficha editorial de DiegoVal Academy, serie Oportunidad. Beca de la Universidad de Twente (Países Bajos): de 3 000 a 22 000 euros para gastos de un año de máster, para quien no es de la Unión Europea ni del Espacio Económico Europeo y tiene notas altas. No paga la matrícula. Plazo: 1 de abril de 2027, a las 16:00 (hora de Europa central). Lo que pocos explican: sin la admisión al máster no puedes pedirla y esa respuesta puede tardar 8 semanas. Fuente: utwente.nl, verificado el 2026-12-21.",
+  "models_used": {
+    "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
+  },
+  "style_version": 3,
+  "format": "image",
+  "status": "draft",
+  "series": "miercoles",
+  "instagram": {
+    "format": "carrusel",
+    "format_reason": "Carrusel de 5 imágenes: explica qué da la ayuda, quién puede pedirla y los pasos; no hay vídeo oficial verificado.",
+    "plain_language_check": {
+      "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+      "answer": "sí",
+      "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-21, 2.ª revisión: «sí» explícito (1.ª fue «no»: ayuda libre, EEE, admisión y número de estudiante sin explicar; corregido)",
+      "checked_text_sha256": "548d66258651f5ff4f1fb05855e4cdfd320eb2c85c5261cf51c11e0dc85c0652"
+    }
+  },
+  "plain_language_check": {
+    "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+    "answer": "sí",
+    "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-21, 2.ª revisión: «sí» explícito (1.ª fue «no»: ayuda libre, EEE, admisión y número de estudiante sin explicar; corregido)",
+    "checked_text_sha256": "f0eb08f3884af55df6d741193e04755223c7c69265eb577be3042df2c5b18ff7"
+  }
+}

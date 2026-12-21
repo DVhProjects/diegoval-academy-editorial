@@ -1,0 +1,79 @@
+{
+ "series": "miercoles",
+ "kicker": "Oportunidad · Máster en Países Bajos",
+ "cover": {
+  "title": "Beca de Países Bajos para buenas notas",
+  "highlight": "buenas notas",
+  "subtitle": "Universidad de Twente. Plazo: 1 de abril de 2027."
+ },
+ "slides": [
+  {
+   "type": "points",
+   "title": "¿Qué es esta beca?",
+   "items": [
+    {
+     "icon": "info",
+     "text": "La Universidad de Twente (Países Bajos) da una ayuda de 3 000 a 22 000 euros para un año de máster."
+    },
+    {
+     "icon": "euro",
+     "text": "Es una compensación por gastos relacionados con el estudio."
+    },
+    {
+     "icon": "globe",
+     "text": "No paga la matrícula (lo que cuesta estudiar). Eso lo pagas tú."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Quién puede pedirla y cómo",
+   "items": [
+    {
+     "text": "No debes ser de un país de la Unión Europea, ni de Noruega, Islandia o Liechtenstein."
+    },
+    {
+     "text": "Debes estar entre el 5 % y el 10 % con las notas más altas de quienes terminaron la carrera contigo."
+    },
+    {
+     "text": "Primero solicita un máster de Twente. Con la admisión (la universidad te acepta), pide la beca."
+    },
+    {
+     "text": "Plazo: 1 de abril de 2027, 16:00 (hora de Europa central)."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Un consejo importante",
+   "items": [
+    {
+     "icon": "info",
+     "text": "Sin la admisión al máster no puedes pedir la beca."
+    },
+    {
+     "icon": "calendar",
+     "text": "La respuesta de admisión puede tardar hasta 8 semanas. Solicita el máster pronto."
+    }
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "En resumen",
+   "items": [
+    {
+     "text": "Ayuda de 3 000 a 22 000 euros para gastos de un año de máster."
+    },
+    {
+     "text": "Plazo: 1 de abril de 2027. Resultados: primera semana de mayo."
+    },
+    {
+     "text": "Esta semana: mira en la web oficial si tu país está en la lista de países que pueden pedirla."
+    }
+   ],
+   "cta": "Más información: utwente.nl"
+  }
+ ],
+ "source": "utwente.nl",
+ "verified": "2026-12-21"
+}

@@ -1,0 +1,32 @@
+{
+ "series": "miercoles",
+ "kicker": "Oportunidad · Máster en Países Bajos",
+ "issue": "N.º 035 · 21 de diciembre de 2026",
+ "headline": "Beca de Países Bajos para buenas notas",
+ "dek": "La Universidad de Twente da de 3 000 a 22 000 euros para gastos de un año de máster.",
+ "highlight": {
+  "label": "Plazo para solicitar",
+  "value": "1 abr 2027",
+  "note": "A las 16:00, hora de Europa central"
+ },
+ "facts": [
+  {
+   "label": "Para quién",
+   "value": "Fuera de la Unión Europea; notas muy altas"
+  },
+  {
+   "label": "No paga",
+   "value": "La matrícula (lo que cuesta estudiar)"
+  },
+  {
+   "label": "Antes",
+   "value": "Ser admitido en el máster"
+  }
+ ],
+ "tip": {
+  "label": "Lo que pocos explican",
+  "text": "Sin la admisión al máster no puedes pedirla, y esa respuesta puede tardar 8 semanas. Solicita pronto."
+ },
+ "source": "utwente.nl",
+ "verified": "2026-12-21"
+}
