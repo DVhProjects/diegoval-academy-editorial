@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-23",
+ "weekday": "miercoles",
+ "type": "oportunidad",
+ "category": "beca_master",
+ "topic": "Máster Erasmus Mundus Human Response (ayuda humanitaria, salud y desplazamiento) 2027-2029: beca de 1 400 euros al mes, plazo 7 de enero de 2027",
+ "topic_key": "human-response-emjm-2027-2029",
+ "primary_url": "https://humanresponse.eu/applications1/",
+ "deadline": "2027-01-07T23:59:00+01:00",
+ "verified_date": "2026-12-23",
+ "buffer_channel_id": "6ae0bdf22f1f5ed648eb92f9",
+ "instagram_channel_id": "6ae71fe8e29c69a17126342a",
+ "platforms": [
+  "linkedin",
+  "instagram"
+ ],
+ "call_status": "abierta",
+ "popularity_evidence": [
+  {
+   "criterio": "respaldo UE",
+   "evidencia": "Máster conjunto Erasmus Mundus del programa Erasmus+ de la Unión Europea; becas completas para los mejores estudiantes",
+   "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+  },
+  {
+   "criterio": "presencia en portal oficial",
+   "evidencia": "Programa con web propia y portal de solicitud de Iscte, edición 2027/2029 explícita",
+   "url": "https://humanresponse.eu/applications1/"
+  }
+ ],
+ "audience_fit": "Estudiantes hispanohablantes con carrera terminada y nivel de inglés demostrable, interesados en ayuda humanitaria y salud; beca completa que no cubre viajes ni vivienda.",
+ "alt_text": "Ficha editorial de DiegoVal Academy, serie Oportunidad. Máster Erasmus Mundus Human Response: 2 años en Portugal, Noruega y Uganda, beca de 1 400 euros al mes, sin pagar matrícula, con seguro. No incluye viajes, vivienda ni visado. Plazo: 7 de enero de 2027, la web no indica la hora. Fuente: humanresponse.eu, verificado el 2026-12-23.",
+ "models_used": {
+  "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
+ },
+ "style_version": 3,
+ "format": "image",
+ "status": "draft",
+ "series": "miercoles",
+ "instagram": {
+  "format": "carrusel",
+  "format_reason": "Carrusel de 5 imágenes: explica qué es el máster, quién puede pedirlo y los pasos; no hay vídeo oficial verificado.",
+  "plain_language_check": {
+   "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+   "answer": "sí",
+   "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-23, 2.ª revisión: «sí» explícito (1.ª fue «no»: cartas, certificado de inglés, matrícula, Erasmus+ sin explicar; corregido)",
+   "checked_text_sha256": "12d0c7c5e85d4eb93f88a6130361fc3581e943e716a2ff5991f46b02da847882"
+  }
+ },
+ "plain_language_check": {
+  "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+  "answer": "sí",
+  "reviewer": "verificador-convocatorias (subagente Sonnet), 2026-12-23, 2.ª revisión: «sí» explícito (1.ª fue «no»: cartas, certificado de inglés, matrícula, Erasmus+ sin explicar; corregido)",
+  "checked_text_sha256": "76c3d00d7a577ea166c63d861a674f390a360971c50fb6365adeb5c6eed262a2"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "series": "miercoles",
+ "kicker": "Oportunidad · Máster en Europa y África",
+ "cover": {
+  "title": "Máster con beca en Portugal, Noruega y Uganda",
+  "highlight": "con beca",
+  "subtitle": "Ayuda humanitaria y salud. Plazo: 7 de enero de 2027."
+ },
+ "slides": [
+  {
+   "type": "points",
+   "title": "¿Qué es este máster?",
+   "items": [
+    {
+     "icon": "info",
+     "text": "Un máster de 2 años, en inglés, sobre ayuda humanitaria, salud y personas que tienen que huir de su casa."
+    },
+    {
+     "icon": "globe",
+     "text": "Lo dan varias universidades a la vez: en Portugal, Noruega y Uganda. Es del programa Erasmus Mundus de la Unión Europea."
+    },
+    {
+     "icon": "euro",
+     "text": "15 becas cada año: 1 400 euros al mes, matrícula pagada (el precio del curso) y seguro de 24 meses."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Quién puede pedirlo y cómo",
+   "items": [
+    {
+     "text": "Título universitario de grado (180 créditos europeos, unos 3 años). Quien ya tuvo otra beca Erasmus Mundus no puede."
+    },
+    {
+     "text": "Certificado de nivel de inglés. La web dice qué nota piden en cada examen."
+    },
+    {
+     "text": "Pulsa el botón «Apply here» de la web oficial, crea tu cuenta y sube tus documentos."
+    },
+    {
+     "text": "Plazo: 7 de enero de 2027. La web no dice la hora."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Un consejo importante",
+   "items": [
+    {
+     "icon": "info",
+     "text": "Piden 2 cartas de recomendación firmadas: las escriben profesores o jefes que te conocen."
+    },
+    {
+     "icon": "calendar",
+     "text": "Pídelas esta semana: tardan en llegar. También piden una carta de motivación (por qué quieres este máster)."
+    }
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "En resumen",
+   "items": [
+    {
+     "text": "No cubre viajes, vivienda, comida ni visado."
+    },
+    {
+     "text": "Plazo: 7 de enero de 2027."
+    },
+    {
+     "text": "Esta semana: revisa si tu certificado de inglés llega a la nota mínima."
+    }
+   ],
+   "cta": "Más información: humanresponse.eu"
+  }
+ ],
+ "source": "humanresponse.eu",
+ "verified": "2026-12-23"
+}
