@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-25",
+  "weekday": "viernes",
+  "type": "research_career",
+  "category": "carrera_phd",
+  "topic": "Qué recomienda la Unión Europea a quien hace un doctorado: selección abierta, ingresos y protección social (no es una ley)",
+  "topic_key": "recomendacion-consejo-ue-condiciones-investigadores-2023",
+  "primary_url": "https://data.consilium.europa.eu/doc/document/ST-15135-2023-REV-1/en/pdf",
+  "deadline": null,
+  "verified_date": "2026-12-25",
+  "buffer_channel_id": "6ae0bdf22f1f5ed648eb92f9",
+  "instagram_channel_id": "6ae71fe8e29c69a17126342a",
+  "platforms": [
+    "linkedin",
+    "instagram"
+  ],
+  "format": "image",
+  "series": "viernes",
+  "style_version": 3,
+  "alt_text": "Ficha editorial de DiegoVal Academy, serie Research & Career. Qué pide la Unión Europea a quien hace un doctorado: una recomendación oficial pide selección abierta, transparente y por mérito, ingresos adecuados y protección social. Es una guía, no una obligación. Lo que pocos explican: en unos países el doctorado es un empleo y en otros una beca de estudiante. Fuente: consilium.europa.eu, verificado el 2026-12-25.",
+  "models_used": {
+    "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
+  },
+  "status": "draft",
+  "instagram": {
+    "format": "carrusel",
+    "format_reason": "Carrusel de 5 imágenes: formato por defecto; explica en pasos sencillos una recomendación oficial; no hay vídeo oficial verificado.",
+    "plain_language_check": {
+      "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+      "answer": "sí",
+      "reviewer": "verificador-convocatorias (subagente), 2026-12-25",
+      "checked_text_sha256": "3e1547d84c5e1cca4d526564bf86352b6c41b7e347a29460f93ec8df54b54ebb"
+    }
+  },
+  "plain_language_check": {
+    "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+    "answer": "sí",
+    "reviewer": "verificador-convocatorias (subagente), 2026-12-25",
+    "checked_text_sha256": "03ec49c8b90c37fa934c00cbee162d13ad957c2abca2b8ee5efee771984c2d81"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "series": "viernes",
+  "kicker": "Research & Career · Carrera y doctorado",
+  "issue": "N.º 034 · 25 de diciembre de 2026",
+  "headline": "Qué pide la Unión Europea a quien hace un doctorado",
+  "dek": "Una recomendación oficial pide selección abierta y buenas condiciones. No es una ley.",
+  "highlight": {
+    "label": "La idea clave",
+    "value": "Es una guía, no una obligación",
+    "note": "Cada país decide cómo aplicarla"
+  },
+  "facts": [
+    {
+      "label": "Selección",
+      "value": "Abierta, transparente y por mérito"
+    },
+    {
+      "label": "Condiciones",
+      "value": "Ingresos adecuados y protección social"
+    },
+    {
+      "label": "Ojo",
+      "value": "Cada país trata distinto al doctorando"
+    }
+  ],
+  "tip": {
+    "label": "Lo que pocos explican",
+    "text": "En unos países el doctorado es un empleo y en otros una beca de estudiante. Pregunta cuál es."
+  },
+  "source": "consilium.europa.eu",
+  "verified": "2026-12-25"
+}

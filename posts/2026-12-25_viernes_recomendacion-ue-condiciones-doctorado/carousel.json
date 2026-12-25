@@ -1,0 +1,76 @@
+{
+  "series": "viernes",
+  "kicker": "Research & Career · Carrera y doctorado",
+  "cover": {
+    "title": "Qué pide la Unión Europea a quien hace un doctorado",
+    "highlight": "doctorado",
+    "subtitle": "Una recomendación oficial: selección abierta y buenas condiciones. No es una ley."
+  },
+  "slides": [
+    {
+      "type": "points",
+      "title": "¿Qué recomienda?",
+      "items": [
+        {
+          "icon": "info",
+          "text": "Que los países de la Unión Europea apoyen una selección abierta, transparente y por mérito."
+        },
+        {
+          "icon": "check",
+          "text": "Que quien investiga antes de terminar el doctorado tenga protección social e ingresos adecuados."
+        },
+        {
+          "icon": "star",
+          "text": "Es del Consejo de la Unión Europea (los gobiernos de los países miembros)."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Qué puedes hacer tú",
+      "items": [
+        {
+          "text": "En una oferta de doctorado, busca cómo es la selección y qué criterios usan."
+        },
+        {
+          "text": "Pregunta si te dan contrato de trabajo o una beca de estudiante."
+        },
+        {
+          "text": "Pregunta qué protección social tendrás (por ejemplo, seguro de salud)."
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Un consejo importante",
+      "items": [
+        {
+          "icon": "star",
+          "text": "Es una recomendación: ningún país está obligado a cumplirla."
+        },
+        {
+          "icon": "info",
+          "text": "El propio texto dice que el doctorando es estudiante en unos países y empleado en otros. Pregunta cuál es tu caso."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "En resumen",
+      "items": [
+        {
+          "text": "La Unión Europea recomienda selección abierta, ingresos adecuados y protección social."
+        },
+        {
+          "text": "No es una ley: cada país decide."
+        },
+        {
+          "text": "Esta semana: en una oferta, mira si es contrato de trabajo o beca."
+        }
+      ],
+      "cta": "Más información: consilium.europa.eu"
+    }
+  ],
+  "source": "consilium.europa.eu",
+  "verified": "2026-12-25"
+}
