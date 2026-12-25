@@ -21,7 +21,7 @@
   "models_used": {
     "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
   },
-  "status": "draft",
+  "status": "scheduled",
   "instagram": {
     "format": "carrusel",
     "format_reason": "Carrusel de 5 imágenes: formato por defecto; explica en pasos sencillos una recomendación oficial; no hay vídeo oficial verificado.",
@@ -30,12 +30,14 @@
       "answer": "sí",
       "reviewer": "verificador-convocatorias (subagente), 2026-12-25",
       "checked_text_sha256": "3e1547d84c5e1cca4d526564bf86352b6c41b7e347a29460f93ec8df54b54ebb"
-    }
+    },
+    "buffer_post_id": "6b2e078d3b7750b7ea6df585"
   },
   "plain_language_check": {
     "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
     "answer": "sí",
     "reviewer": "verificador-convocatorias (subagente), 2026-12-25",
     "checked_text_sha256": "03ec49c8b90c37fa934c00cbee162d13ad957c2abca2b8ee5efee771984c2d81"
-  }
+  },
+  "buffer_post_id": "6b2e077b1444d0e1aa2b44eb"
 }

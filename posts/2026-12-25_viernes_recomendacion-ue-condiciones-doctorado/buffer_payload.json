@@ -1,0 +1,17 @@
+{
+  "channelId": "6ae0bdf22f1f5ed648eb92f9",
+  "schedulingType": "automatic",
+  "text": "¿Qué pide la Unión Europea a quien hace un doctorado? Una recomendación oficial da algunas pistas. No es una ley.\n\nEn corto:\n• Qué es: una recomendación del Consejo de la Unión Europea (los gobiernos de los países miembros), con texto de diciembre de 2023. Es una guía: cada país decide cómo aplicarla.\n• Selección: pide que sea abierta, transparente y por mérito, sin castigar las pausas en la carrera.\n• Condiciones: para quien investiga antes de terminar el doctorado, pide protección social, condiciones de trabajo como las de otros investigadores e ingresos adecuados.\n• El propio texto reconoce un problema: el doctorando es estudiante en unos países y empleado en otros.\n\nLo que pocos explican: por eso, en una oferta, conviene preguntar si te dan un contrato de trabajo o una beca de estudiante.\n\nCómo empezar:\n1. En la oferta, busca cómo es la selección y qué criterios usan.\n2. Pregunta si es contrato o beca, y qué protección social incluye (por ejemplo, seguro de salud).\n\nTexto oficial (en inglés): https://data.consilium.europa.eu/doc/document/ST-15135-2023-REV-1/en/pdf\n\nVerificado el: 2026-12-25\n\n#Doctorado #Investigación #Europa",
+  "assets": [
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/c2155b2e0187359c7fb1f5df0e173a27eafd1a8a/posts/2026-12-25_viernes_recomendacion-ue-condiciones-doctorado/post.png",
+        "metadata": {
+          "altText": "Ficha editorial de DiegoVal Academy, serie Research & Career. Qué pide la Unión Europea a quien hace un doctorado: una recomendación oficial pide selección abierta, transparente y por mérito, ingresos adecuados y protección social. Es una guía, no una obligación. Lo que pocos explican: en unos países el doctorado es un empleo y en otros una beca de estudiante. Fuente: consilium.europa.eu, verificado el 2026-12-25."
+        }
+      }
+    }
+  ],
+  "mode": "customScheduled",
+  "dueAt": "2026-12-25T12:30:00+01:00"
+}
