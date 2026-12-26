@@ -1,0 +1,76 @@
+{
+ "series": "sabado",
+ "kicker": "Guía práctica · Preparar la solicitud",
+ "cover": {
+  "title": "Cómo pedir una carta de recomendación",
+  "highlight": "recomendación",
+  "subtitle": "Muchas becas la piden. Consejos de una presentación oficial de la Unión Europea."
+ },
+ "slides": [
+  {
+   "type": "points",
+   "title": "¿Qué es esta carta?",
+   "items": [
+    {
+     "icon": "info",
+     "text": "Es un texto que escribe una persona que te conoce, por ejemplo un profesor o un jefe."
+    },
+    {
+     "icon": "star",
+     "text": "Cuenta cómo eres como estudiante o trabajador."
+    },
+    {
+     "icon": "info",
+     "text": "Muchas becas y másteres la piden para elegir a quién admiten."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "¿A quién y cuándo se la pides?",
+   "items": [
+    {
+     "text": "Elige a alguien que te conozca de verdad y pueda hablar de ti."
+    },
+    {
+     "text": "Pide la carta lo antes posible: quien la escribe suele tener poco tiempo."
+    },
+    {
+     "text": "Escribe un mensaje claro, corto y concreto."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Un consejo importante",
+   "items": [
+    {
+     "icon": "calendar",
+     "text": "Facilítaselo: envía, por ejemplo, tu CV (resumen de tus estudios) y tu carta de motivación (por qué la quieres)."
+    },
+    {
+     "icon": "info",
+     "text": "Después, un recordatorio amable si hace falta, y gracias."
+    }
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "En resumen",
+   "items": [
+    {
+     "text": "Elige a alguien que te conozca y pídesela pronto."
+    },
+    {
+     "text": "Sé claro y concreto, y envía tus documentos."
+    },
+    {
+     "text": "Esta semana: haz una lista de 2 o 3 personas a quienes podrías pedírsela."
+    }
+   ],
+   "cta": "Más información: erasmus-networks.ec.europa.eu"
+  }
+ ],
+ "source": "erasmus-networks.ec.europa.eu",
+ "verified": "2026-12-26"
+}

@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-26",
+ "weekday": "sabado",
+ "type": "educativo",
+ "category": "preparar_solicitud",
+ "topic": "Cómo pedir una carta de recomendación: a quién, cuándo y cómo, según una presentación oficial de la Unión Europea",
+ "topic_key": "cartas-recomendacion-pedir",
+ "primary_url": "https://erasmus-networks.ec.europa.eu/system/files/2025-03/EMJM%20Application%20Process%20-%20EMJM%20Webinar%20-%20Sri%20Lanka%20-%2008-11-%202024.pdf",
+ "deadline": null,
+ "verified_date": "2026-12-26",
+ "buffer_channel_id": "6ae0bdf22f1f5ed648eb92f9",
+ "instagram_channel_id": "6ae71fe8e29c69a17126342a",
+ "platforms": [
+  "linkedin",
+  "instagram"
+ ],
+ "format": "image",
+ "series": "sabado",
+ "style_version": 3,
+ "alt_text": "Ficha editorial de DiegoVal Academy, serie Guía práctica. Cómo pedir una carta de recomendación: elige a alguien que te conozca, pídesela lo antes posible y con un mensaje claro y concreto. Lo que pocos explican: envía tus documentos para que le resulte fácil, y da las gracias. Fuente: erasmus-networks.ec.europa.eu, verificado el 2026-12-26.",
+ "models_used": {
+  "investigacion_redaccion": "claude-sonnet-5-5 (rutina nube)"
+ },
+ "status": "draft",
+ "instagram": {
+  "format": "carrusel",
+  "format_reason": "Carrusel de 5 imágenes: formato por defecto; explica pasos cortos; no hay vídeo oficial verificado.",
+  "plain_language_check": {
+   "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+   "answer": "sí",
+   "reviewer": "verificador-convocatorias (subagente), 2026-12-26, «sí»; cambios menores recomendados aplicados después",
+   "checked_text_sha256": "04cd2cec934c45242dd5c8ad22b8592602044621136f266b33ef1cec3c5296b2"
+  }
+ },
+ "plain_language_check": {
+  "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
+  "answer": "sí",
+  "reviewer": "verificador-convocatorias (subagente), 2026-12-26, «sí»; cambios menores recomendados aplicados después",
+  "checked_text_sha256": "8c974a9ad85079e44d1c7dc846c69ec9848827f6eaadaf7a1b278e58275fa58b"
+ }
+}
