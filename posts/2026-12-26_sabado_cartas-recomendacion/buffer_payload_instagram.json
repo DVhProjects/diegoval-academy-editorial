@@ -1,0 +1,55 @@
+{
+  "channelId": "6ae71fe8e29c69a17126342a",
+  "schedulingType": "automatic",
+  "text": "¿Tu beca o máster pide una carta de recomendación? 📝 Es un texto que escribe alguien que te conoce, como un profesor o un jefe.\n\n✅ Elige a alguien que te conozca de verdad\n✅ Pide la carta lo antes posible\n✅ Mensaje claro, corto y concreto\n✅ Envía tus documentos (por ejemplo, tu CV: un resumen de tus estudios) para que le resulte fácil\n✅ Si hace falta, un recordatorio amable, y gracias\n\nEsta semana: haz una lista de 2 o 3 personas a quienes podrías pedírsela. Fuente oficial, en inglés: erasmus-networks.ec.europa.eu\n\nVerificado el: 2026-12-26\n\n#Becas #Solicitud #Máster #EstudiarEnEuropa #DiegoValAcademy",
+  "assets": [
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/84a011a203e6c2f46c21a4b06757aa75b656db1a/posts/2026-12-26_sabado_cartas-recomendacion/slide-1.png",
+        "metadata": {
+          "altText": "Portada: Cómo pedir una carta de recomendación Muchas becas la piden. Consejos de una presentación oficial de la Unión Europea."
+        }
+      }
+    },
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/84a011a203e6c2f46c21a4b06757aa75b656db1a/posts/2026-12-26_sabado_cartas-recomendacion/slide-2.png",
+        "metadata": {
+          "altText": "¿Qué es esta carta?. Es un texto que escribe una persona que te conoce, por ejemplo un profesor o un jefe. Cuenta cómo eres como estudiante o trabajador. Muchas becas y másteres la piden para elegir a quién admiten."
+        }
+      }
+    },
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/84a011a203e6c2f46c21a4b06757aa75b656db1a/posts/2026-12-26_sabado_cartas-recomendacion/slide-3.png",
+        "metadata": {
+          "altText": "¿A quién y cuándo se la pides?. Elige a alguien que te conozca de verdad y pueda hablar de ti. Pide la carta lo antes posible: quien la escribe suele tener poco tiempo. Escribe un mensaje claro, corto y concreto."
+        }
+      }
+    },
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/84a011a203e6c2f46c21a4b06757aa75b656db1a/posts/2026-12-26_sabado_cartas-recomendacion/slide-4.png",
+        "metadata": {
+          "altText": "Un consejo importante. Facilítaselo: envía, por ejemplo, tu CV (resumen de tus estudios) y tu carta de motivación (por qué la quieres). Después, un recordatorio amable si hace falta, y gracias."
+        }
+      }
+    },
+    {
+      "image": {
+        "url": "https://raw.githubusercontent.com/DVhProjects/diegoval-academy-editorial/84a011a203e6c2f46c21a4b06757aa75b656db1a/posts/2026-12-26_sabado_cartas-recomendacion/slide-5.png",
+        "metadata": {
+          "altText": "En resumen. Elige a alguien que te conozca y pídesela pronto. Sé claro y concreto, y envía tus documentos. Esta semana: haz una lista de 2 o 3 personas a quienes podrías pedírsela. Más información: erasmus-networks.ec.europa.eu"
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+    }
+  },
+  "mode": "customScheduled",
+  "dueAt": "2026-12-26T11:00:00+01:00"
+}

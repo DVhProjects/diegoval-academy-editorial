@@ -1,6 +1,6 @@
 # Validación Instagram — 2026-12-26_sabado_cartas-recomendacion
 
-Ejecutado: 2026-12-26T07:03:38+01:00
+Ejecutado: 2026-12-26T07:04:01+01:00
 Decisión: **APROBADA para publicar**
 
 | Estado | Comprobación | Detalle |

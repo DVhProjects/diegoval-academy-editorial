@@ -6,7 +6,7 @@ En corto:
 • Cuándo: pide la carta lo antes posible. Esa gente suele estar ocupada.
 • Cómo: con un mensaje claro, corto y concreto.
 
-Lo que pocos explican: hazle el trabajo fácil. Envía con tu mensaje los documentos que le ayuden (por ejemplo, tu CV (un resumen de tus estudios y tu experiencia)). Si no responde, un recordatorio amable. Y al final, gracias.
+Lo que pocos explican: hazle el trabajo fácil. Envía con tu mensaje los documentos que le ayuden (por ejemplo, tu CV, que es un resumen de tus estudios y tu experiencia). Si no responde, un recordatorio amable. Y al final, gracias.
 
 Cómo empezar esta semana:
 1. Haz una lista de 2 o 3 personas que te conocen bien.

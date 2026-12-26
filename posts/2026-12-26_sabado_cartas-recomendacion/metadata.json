@@ -36,6 +36,6 @@
   "question": "¿Una persona que nunca ha solicitado una beca ni un doctorado entendería este texto sin buscar explicaciones adicionales?",
   "answer": "sí",
   "reviewer": "verificador-convocatorias (subagente), 2026-12-26, «sí»; cambios menores recomendados aplicados después",
-  "checked_text_sha256": "8c974a9ad85079e44d1c7dc846c69ec9848827f6eaadaf7a1b278e58275fa58b"
+  "checked_text_sha256": "dbbd92e1a1443e7709712c2a11b58bde0a65c558741c2630b90c814622aa8a1d"
  }
 }

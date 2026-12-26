@@ -1,6 +1,6 @@
 # Validación — 2026-12-26_sabado_cartas-recomendacion
 
-Ejecutado: 2026-12-26T07:03:38+01:00
+Ejecutado: 2026-12-26T07:04:00+01:00
 Decisión: **APROBADA para publicar**
 
 | Estado | Comprobación | Detalle |
@@ -10,7 +10,7 @@ Decisión: **APROBADA para publicar**
 | PASS | Imagen | 1080x1350 PNG, 1 archivo (+5 diapositivas de carrusel, ignoradas) |
 | PASS | Canal Buffer | DiegoVal Academy (6ae0bdf22f1f5ed648eb92f9) |
 | PASS | Verificación del día | 2026-12-26 |
-| PASS | Longitud del texto | 1163/1300 caracteres |
+| PASS | Longitud del texto | 1169/1300 caracteres |
 | PASS | Fecha visible en el texto | Verificado el: 2026-12-26 |
 | PASS | Marcadores pendientes | ninguno |
 | PASS | Enlaces documentados en sources.md | 1 enlaces |
